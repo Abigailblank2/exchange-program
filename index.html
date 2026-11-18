@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CS exchange courses</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-copy">
+      <p class="eyebrow">Ben-Gurion University · Computer science</p>
+      <h1>Approved exchange courses</h1>
+      <p class="lede" id="summary"></p>
+    </div>
+    <div class="top-tools">
+      <label class="search">
+        <span class="sr">Search universities and courses</span>
+        <input id="search" type="search" placeholder="Search a university, course, or code" autocomplete="off">
+      </label>
+      <label class="select">
+        Sort
+        <select id="sort">
+          <option value="courses">Most courses</option>
+          <option value="name">Name</option>
+          <option value="rating">Your rating</option>
+          <option value="options">Options-list order</option>
+        </select>
+      </label>
+      <label class="select">
+        Course type
+        <select id="type">
+          <option value="">All types</option>
+          <option value="Mandatory Course">Mandatory</option>
+          <option value="Elective Course">Elective</option>
+          <option value="General Course">General</option>
+          <option value="__none">Type not recorded</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="side-head">
+        <h2>Universities</h2>
+        <div class="toggles">
+          <label><input id="show-empty" type="checkbox"> No CS courses</label>
+          <label><input id="show-hidden" type="checkbox"> Hidden <span id="hidden-count"></span></label>
+        </div>
+      </div>
+      <div id="uni-tabs" class="uni-tabs" role="tablist" aria-label="Universities"></div>
+    </aside>
+    <main id="panel" class="panel" role="tabpanel"></main>
+  </div>
+
+  <section class="notes">
+    <h2>How this list was matched</h2>
+    <p id="match-note"></p>
+    <details>
+      <summary id="excluded-summary">Courses left out</summary>
+      <div id="excluded"></div>
+    </details>
+  </section>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
