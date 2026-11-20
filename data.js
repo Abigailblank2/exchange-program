@@ -1,9 +1,9 @@
 window.EXCHANGE_DATA = {
   "generatedFrom": {
     "courses": "exchange-approved-courses.xlsx",
-    "universities": "STAStudiesAbroadSearchUniversity.pdf"
+    "universities": "STAStudiesAbroadSearchUniversity 20 November 2026"
   },
-  "note": "The university PDF is a printout that ends on page 12 of 13, in the middle of the Temple University row. Schools that appeared only on the missing last page are not included.",
+  "note": "Partner universities are the complete 20 November 2026 options list. A course is listed only when its host university is on that list. When the same course name appears more than once at one university, only the latest approval is kept.",
   "universities": [
     {
       "id": "universidad-torcuato-di-tella",
@@ -518,21 +518,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "4554",
-          "department": "Department of Computer ScienceDepartment of Computer Science",
-          "listedAs": "University of Innsbruck",
-          "country": "Austria",
-          "code": "703139",
-          "title": "Advanced Functional Programming",
-          "hostCredits": "5",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "21/01/2025",
-          "approvedBy": "יוסי אורן"
-        },
-        {
           "id": "4834",
           "department": "Computer Science",
           "listedAs": "University of Innsbruck",
@@ -653,21 +638,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "5127",
-          "department": "Computer Science",
-          "listedAs": "University of Innsbruck",
-          "country": "Austria",
-          "code": "703087",
-          "title": "Distributed Systems",
-          "hostCredits": "4.5",
-          "bguCredits": "4",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/02/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "7831",
           "department": "Computer Sciences",
           "listedAs": "University of Innsbruck",
@@ -711,36 +681,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "30/12/2025",
           "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "3894",
-          "department": "Department of Computer Science",
-          "listedAs": "University of Innsbruck",
-          "country": "Austria",
-          "code": "703135",
-          "title": "Introduction to Robotics",
-          "hostCredits": "5",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "08/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "4548",
-          "department": "Department of Computer ScienceDepartment of Computer Science",
-          "listedAs": "University of Innsbruck",
-          "country": "Austria",
-          "code": "703135",
-          "title": "Introduction to Robotics",
-          "hostCredits": "5",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "21/01/2025",
-          "approvedBy": "יוסי אורן"
         },
         {
           "id": "4833",
@@ -833,21 +773,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "3895",
-          "department": "Department of Computer Science",
-          "listedAs": "University of Innsbruck",
-          "country": "Austria",
-          "code": "703034",
-          "title": "PS Computer Networks and Internet Technology",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "08/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "7093",
           "department": "Computer Science",
           "listedAs": "University of Innsbruck",
@@ -860,21 +785,6 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "03/02/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "3893",
-          "department": "Department of Computer Science",
-          "listedAs": "University of Innsbruck",
-          "country": "Austria",
-          "code": "703088",
-          "title": "PS Distributed Systems",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "08/01/2025",
           "approvedBy": "מאיר גולדברג"
         },
         {
@@ -921,21 +831,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "02/08/2020",
           "approvedBy": "ד\"ר עדן כלמטץ"
-        },
-        {
-          "id": "3896",
-          "department": "Department of Computer Science",
-          "listedAs": "University of Innsbruck",
-          "country": "Austria",
-          "code": "703090",
-          "title": "PS Visual Computing",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "08/01/2025",
-          "approvedBy": "מאיר גולדברג"
         },
         {
           "id": "7092",
@@ -1340,21 +1235,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "199",
-          "department": "Computer Science",
-          "listedAs": "McGill University",
-          "country": "Canada",
-          "code": "COMP553",
-          "title": "Algorithmic Game Theory",
-          "hostCredits": "4",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "02/08/2021",
-          "approvedBy": "ד\"ר עדן כלמטץ"
-        },
-        {
           "id": "6708",
           "department": "Electrical & Computer Engineering",
           "listedAs": "McGill University",
@@ -1430,51 +1310,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "4407",
-          "department": "Computer Science",
-          "listedAs": "McGill University",
-          "country": "Canada",
-          "code": "COMP551",
-          "title": "Applied Machine Learning",
-          "hostCredits": "4",
-          "bguCredits": "4",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "20/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "4404",
-          "department": "Computer Science",
-          "listedAs": "McGill University",
-          "country": "Canada",
-          "code": "COMP 424",
-          "title": "Artificial Intelligence",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "20/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "5834",
-          "department": "Computer Science",
-          "listedAs": "McGill University",
-          "country": "Canada",
-          "code": "COMP 424",
-          "title": "Artificial Intelligence",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "22/07/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "6584",
           "department": "Computer Science",
           "listedAs": "McGill University",
@@ -1513,51 +1348,6 @@ window.EXCHANGE_DATA = {
           "title": "Computational Biology Methods and Research",
           "hostCredits": "4",
           "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "02/08/2020",
-          "approvedBy": "ד\"ר עדן כלמטץ"
-        },
-        {
-          "id": "4017",
-          "department": "computer science",
-          "listedAs": "McGill University",
-          "country": "Canada",
-          "code": "COMP 445",
-          "title": "Computational Linguistics",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "12/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "5833",
-          "department": "Computer Science",
-          "listedAs": "McGill University",
-          "country": "Canada",
-          "code": "COMP 445",
-          "title": "Computational Linguistics",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "22/07/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "206",
-          "department": "Computer Science",
-          "listedAs": "McGill University",
-          "country": "Canada",
-          "code": "COMP445",
-          "title": "Computational Linguistics",
-          "hostCredits": "3",
-          "bguCredits": "3",
           "type": "",
           "instead": "",
           "semester": "Fall",
@@ -1745,21 +1535,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "גיל שלו"
         },
         {
-          "id": "6705",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "McGill University",
-          "country": "Canada",
-          "code": "ECSE 331",
-          "title": "Electronics",
-          "hostCredits": "4",
-          "bguCredits": "3.5",
-          "type": "Mandatory Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "14/01/2026",
-          "approvedBy": "גיל שלו"
-        },
-        {
           "id": "6850",
           "department": "Computer Engineering",
           "listedAs": "McGill University",
@@ -1803,21 +1578,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "05/01/2026",
           "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "212",
-          "department": "Computer Science",
-          "listedAs": "McGill University",
-          "country": "Canada",
-          "code": "COMP558",
-          "title": "Fundamentals of Computer vision",
-          "hostCredits": "4",
-          "bguCredits": "2",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "11/06/2022",
-          "approvedBy": "פרופסור אילן הירשברג"
         },
         {
           "id": "6581",
@@ -1878,21 +1638,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "22/07/2025",
           "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "213",
-          "department": "Computer Science",
-          "listedAs": "McGill University",
-          "country": "Canada",
-          "code": "COMP417",
-          "title": "Introduction Robotics and Intelligent Systems",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "02/08/2020",
-          "approvedBy": "ד\"ר עדן כלמטץ"
         },
         {
           "id": "6707",
@@ -1983,21 +1728,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "20/01/2025",
           "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "216",
-          "department": "Computer Science",
-          "listedAs": "McGill University",
-          "country": "Canada",
-          "code": "COMP550",
-          "title": "Natural language Processing",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/02/2011",
-          "approvedBy": "פרופסור אילן הירשברג"
         },
         {
           "id": "217",
@@ -2233,21 +1963,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "12/01/2026",
           "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "245",
-          "department": "Computer Science",
-          "listedAs": "Queen's University",
-          "country": "Canada",
-          "code": "CSIC352",
-          "title": "Artificial Intelligence",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "02/08/2020",
-          "approvedBy": "ד\"ר עדן כלמטץ"
         },
         {
           "id": "246",
@@ -2520,21 +2235,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "255",
-          "department": "Computer Science",
-          "listedAs": "Queen's University",
-          "country": "Canada",
-          "code": "CISC282",
-          "title": "Fundamentals of Web Development",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "02/08/2020",
-          "approvedBy": "ד\"ר עדן כלמטץ"
-        },
-        {
           "id": "256",
           "department": "Computer Science",
           "listedAs": "Queen's University",
@@ -2571,21 +2271,6 @@ window.EXCHANGE_DATA = {
           "country": "Canada",
           "code": "CISC486",
           "title": "Game Engine Development",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "02/08/2020",
-          "approvedBy": "ד\"ר עדן כלמטץ"
-        },
-        {
-          "id": "259",
-          "department": "Computer Science",
-          "listedAs": "Queen's University",
-          "country": "Canada",
-          "code": "CISC325",
-          "title": "Human- Computer Interaction",
           "hostCredits": "3",
           "bguCredits": "3",
           "type": "",
@@ -2850,21 +2535,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "270",
-          "department": "Computer Science",
-          "listedAs": "Queen's University",
-          "country": "Canada",
-          "code": "CISC453",
-          "title": "Topics in Artificial Intelligence",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "02/08/2020",
-          "approvedBy": "ד\"ר עדן כלמטץ"
-        },
-        {
           "id": "271",
           "department": "Computer Science",
           "listedAs": "Queen's University",
@@ -2925,21 +2595,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "6035",
-          "department": "Computer Science",
-          "listedAs": "Queen's University",
-          "country": "Canada",
-          "code": "CISC 454",
-          "title": "Computer Graphics",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Spring",
-          "approved": "12/11/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "6037",
           "department": "Computer Science",
           "listedAs": "Queen's University",
@@ -2983,41 +2638,18 @@ window.EXCHANGE_DATA = {
           "semester": "Spring",
           "approved": "12/11/2025",
           "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "6039",
-          "department": "Computer Science",
-          "listedAs": "Queen's University",
-          "country": "Canada",
-          "code": "CISC 271",
-          "title": "Linear Methods for Artificial Intelligence",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Spring",
-          "approved": "12/11/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "6040",
-          "department": "Computer Science",
-          "listedAs": "Queen's University",
-          "country": "Canada",
-          "code": "CISC 223",
-          "title": "Software Specifications",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Spring",
-          "approved": "12/11/2025",
-          "approvedBy": "מאיר גולדברג"
         }
       ],
       "listedAs": [
         "Queen's University"
       ]
+    },
+    {
+      "id": "huron-university",
+      "country": "Canada",
+      "name": "Huron University",
+      "courses": [],
+      "listedAs": []
     },
     {
       "id": "charles-university-prague",
@@ -3083,21 +2715,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "20/01/2025",
           "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "109",
-          "department": "Computer Science",
-          "listedAs": "Charles University Prague (Univerzita Karlova v Praze)",
-          "country": "Czech Republic",
-          "code": "NDVI040",
-          "title": "Big data management and NoSQL Databases",
-          "hostCredits": "5",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "02/08/2020",
-          "approvedBy": "ד\"ר עדן כלמטץ"
         },
         {
           "id": "4426",
@@ -3196,21 +2813,6 @@ window.EXCHANGE_DATA = {
           "country": "Czech Republic",
           "code": "NPGR038",
           "title": "Introduction to Computer Game Development",
-          "hostCredits": "5",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "12/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "4013",
-          "department": "Computer Science, Software Engineering",
-          "listedAs": "Charles University Prague",
-          "country": "Czech Republic",
-          "code": "NPFL129",
-          "title": "Introduction to Machine Learning with Python",
           "hostCredits": "5",
           "bguCredits": "4",
           "type": "",
@@ -3734,36 +3336,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "אדיר אבן"
         },
         {
-          "id": "8033",
-          "department": "Computer Sciences",
-          "listedAs": "Ludwig Maximilians University Munich (LMU)",
-          "country": "Germany",
-          "code": "16004",
-          "title": "Data Mining Algorithmen I Deep Learning and Artificial Intelligence Humen-Centered Security",
-          "hostCredits": "666",
-          "bguCredits": "444",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "19/10/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "8034",
-          "department": "Computer Sciences",
-          "listedAs": "Ludwig Maximilians University Munich (LMU)",
-          "country": "Germany",
-          "code": "16015",
-          "title": "Data Mining Algorithmen I Deep Learning and Artificial Intelligence Humen-Centered Security",
-          "hostCredits": "666",
-          "bguCredits": "444",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "19/10/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "8035",
           "department": "Computer Sciences",
           "listedAs": "Ludwig Maximilians University Munich (LMU)",
@@ -3809,36 +3381,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "3784",
-          "department": "Computer Science",
-          "listedAs": "Ludwig Maximilians University Munich (LMU)",
-          "country": "Germany",
-          "code": "16501",
-          "title": "Deep Learning and Artificial Intelligence",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "01/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "4841",
-          "department": "Computer Science",
-          "listedAs": "Ludwig Maximilians University Munich (LMU)",
-          "country": "Germany",
-          "code": "16501",
-          "title": "Deep Learning and Artificial Intelligence",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "28/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "3777",
           "department": "Computer Science",
           "listedAs": "Ludwig Maximilians University Munich (LMU)",
@@ -3867,21 +3409,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "17/01/2025",
           "approvedBy": "אדיר אבן"
-        },
-        {
-          "id": "4839",
-          "department": "Computer Science",
-          "listedAs": "Ludwig Maximilians University Munich (LMU)",
-          "country": "Germany",
-          "code": "16465",
-          "title": "Emerging Topics in Machine Learning and AI",
-          "hostCredits": "2",
-          "bguCredits": "2",
-          "type": "General Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "28/01/2025",
-          "approvedBy": "מאיר גולדברג"
         },
         {
           "id": "4842",
@@ -3944,21 +3471,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "4952",
-          "department": "Computer Science",
-          "listedAs": "Ludwig Maximilians University Munich (LMU)",
-          "country": "Germany",
-          "code": "16903",
-          "title": "Human Centered Security",
-          "hostCredits": "4",
-          "bguCredits": "3",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "29/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "4389",
           "department": "Buisness Administration , Statistics , Computer Science",
           "listedAs": "Ludwig Maximilians University Munich (LMU)",
@@ -3986,21 +3498,6 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "30/10/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "3781",
-          "department": "Computer Science",
-          "listedAs": "Ludwig Maximilians University Munich (LMU)",
-          "country": "Germany",
-          "code": "16903",
-          "title": "Human-Centered Security",
-          "hostCredits": "2",
-          "bguCredits": "2",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "01/01/2025",
           "approvedBy": "מאיר גולדברג"
         },
         {
@@ -4124,21 +3621,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "6024",
-          "department": "Computer Science",
-          "listedAs": "Ludwig Maximilians University Munich (LMU)",
-          "country": "Germany",
-          "code": "16452",
-          "title": "Parallel and High Performance Computing",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "30/10/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "6955",
           "department": "Computer Science",
           "listedAs": "Ludwig Maximilians University Munich (LMU)",
@@ -4151,36 +3633,6 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "21/01/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "3783",
-          "department": "Computer Science",
-          "listedAs": "Ludwig Maximilians University Munich (LMU)",
-          "country": "Germany",
-          "code": "16488",
-          "title": "Parallel and High Performance Computing",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "01/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "4949",
-          "department": "Computer Science",
-          "listedAs": "Ludwig Maximilians University Munich (LMU)",
-          "country": "Germany",
-          "code": "16489",
-          "title": "Parallel and High Performance Computing",
-          "hostCredits": "5",
-          "bguCredits": "4",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "29/01/2025",
           "approvedBy": "מאיר גולדברג"
         },
         {
@@ -4349,21 +3801,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "25/03/2026",
           "approvedBy": "גיל שלו"
-        },
-        {
-          "id": "7524",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "Regensburg University of Applied Sciences (OTH)",
-          "country": "Germany",
-          "code": "SUS",
-          "title": "Signals and systems",
-          "hostCredits": "9",
-          "bguCredits": "4",
-          "type": "Mandatory Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "23/03/2026",
-          "approvedBy": "גיל שלו"
         }
       ],
       "listedAs": [
@@ -4481,21 +3918,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "7460",
-          "department": "Computer Science",
-          "listedAs": "Technical University Berlin (TUB)",
-          "country": "Germany",
-          "code": "41127",
-          "title": "Algorithms for Distributed Systems",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "16/02/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "360",
           "department": "Computer Science",
           "listedAs": "TU Berlin",
@@ -4556,21 +3978,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "364",
-          "department": "Computer Science",
-          "listedAs": "TU Berlin",
-          "country": "Germany",
-          "code": "0432L135",
-          "title": "Cloud Computing",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "01/05/2018",
-          "approvedBy": "פרופסור איתן בכמט"
-        },
-        {
           "id": "4732",
           "department": "Computer Science",
           "listedAs": "Technical University Berlin (TUB)",
@@ -4584,21 +3991,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "26/01/2025",
           "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "365",
-          "department": "Computer Science",
-          "listedAs": "TU Berlin",
-          "country": "Germany",
-          "code": "40772",
-          "title": "Cloud Prototyping",
-          "hostCredits": "12",
-          "bguCredits": "9",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/12/2024",
-          "approvedBy": "ד''ר מאיר גולדברג"
         },
         {
           "id": "4425",
@@ -4691,21 +4083,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "ד\"ר מאיר גולדברג"
         },
         {
-          "id": "3789",
-          "department": "Computer Science",
-          "listedAs": "Technical University Berlin (TUB)",
-          "country": "Germany",
-          "code": "40181",
-          "title": "Computer-Supported Interaction",
-          "hostCredits": "3",
-          "bguCredits": "2",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "01/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "6600",
           "department": "Computer Science",
           "listedAs": "Technical University Berlin (TUB)",
@@ -4734,21 +4111,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "03/12/2024",
           "approvedBy": "ד\"ר מאיר גולדברג"
-        },
-        {
-          "id": "3786",
-          "department": "Computer Science",
-          "listedAs": "Technical University Berlin (TUB)",
-          "country": "Germany",
-          "code": "40130",
-          "title": "Current Topics in Computational Neuroscience",
-          "hostCredits": "3",
-          "bguCredits": "2",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "01/01/2025",
-          "approvedBy": "מאיר גולדברג"
         },
         {
           "id": "4733",
@@ -4796,21 +4158,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "374",
-          "department": "Computer Science",
-          "listedAs": "TU Berlin",
-          "country": "Germany",
-          "code": "41168",
-          "title": "Data Science for Cognitive Neuroscience",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/12/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
-        },
-        {
           "id": "4434",
           "department": "Computer and Information Science",
           "listedAs": "Technical University Berlin (TUB)",
@@ -4856,21 +4203,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "4438",
-          "department": "Computer and Information Science",
-          "listedAs": "Technical University Berlin (TUB)",
-          "country": "Germany",
-          "code": "#41071 / 1",
-          "title": "Deep Learning 1",
-          "hostCredits": "6",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "20/01/2025",
-          "approvedBy": "יוסי אורן"
-        },
-        {
           "id": "7030",
           "department": "Computer Science",
           "listedAs": "Technical University Berlin (TUB)",
@@ -4883,66 +4215,6 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "26/01/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "377",
-          "department": "Computer Science",
-          "listedAs": "TU Berlin",
-          "country": "Germany",
-          "code": "41071",
-          "title": "Deep learning 1",
-          "hostCredits": "6",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "10/06/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
-        },
-        {
-          "id": "3790",
-          "department": "Computer Science",
-          "listedAs": "Technical University Berlin (TUB)",
-          "country": "Germany",
-          "code": "41071",
-          "title": "Deep learning 1",
-          "hostCredits": "6",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "01/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "4131",
-          "department": "Institute for Software Engineering and Theoretical Computer Science",
-          "listedAs": "Technical University Berlin (TUB)",
-          "country": "Germany",
-          "code": "41071",
-          "title": "Deep Learning 1",
-          "hostCredits": "6",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "14/01/2025",
-          "approvedBy": "יוסי אורן"
-        },
-        {
-          "id": "4555",
-          "department": "Computer Science",
-          "listedAs": "Technical University Berlin (TUB)",
-          "country": "Germany",
-          "code": "41071",
-          "title": "Deep Learning 1",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "22/01/2025",
           "approvedBy": "מאיר גולדברג"
         },
         {
@@ -5051,21 +4323,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "7026",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "Technical University Berlin (TUB)",
-          "country": "Germany",
-          "code": "40256",
-          "title": "Foundations of Stochastic Processes",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "Mandatory Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "26/01/2026",
-          "approvedBy": "גיל שלו"
-        },
-        {
           "id": "7255",
           "department": "Electrical & Computer Engineering",
           "listedAs": "Technical University Berlin (TUB)",
@@ -5079,51 +4336,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "08/02/2026",
           "approvedBy": "גיל שלו"
-        },
-        {
-          "id": "389",
-          "department": "Computer Science",
-          "listedAs": "TU Berlin",
-          "country": "Germany",
-          "code": "41039",
-          "title": "History of Computer Systems",
-          "hostCredits": "3",
-          "bguCredits": "2",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/12/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
-        },
-        {
-          "id": "3788",
-          "department": "Computer Science",
-          "listedAs": "Technical University Berlin (TUB)",
-          "country": "Germany",
-          "code": "41039",
-          "title": "History of computer systems",
-          "hostCredits": "3",
-          "bguCredits": "2",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "01/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "4838",
-          "department": "Computer Science",
-          "listedAs": "Technical University Berlin (TUB)",
-          "country": "Germany",
-          "code": "41039",
-          "title": "History of Computer Systems",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "28/01/2025",
-          "approvedBy": "מאיר גולדברג"
         },
         {
           "id": "6602",
@@ -5231,21 +4443,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "ד\"ר מאיר גולדברג"
         },
         {
-          "id": "4132",
-          "department": "Institute for Software Engineering and Theoretical Computer Science",
-          "listedAs": "Technical University Berlin (TUB)",
-          "country": "Germany",
-          "code": "40548",
-          "title": "Machine Intelligence I",
-          "hostCredits": "6",
-          "bguCredits": "3.5",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "14/01/2025",
-          "approvedBy": "יוסי אורן"
-        },
-        {
           "id": "4735",
           "department": "Computer Science",
           "listedAs": "Technical University Berlin (TUB)",
@@ -5259,21 +4456,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "26/01/2025",
           "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "4435",
-          "department": "Computer and Information Science",
-          "listedAs": "Technical University Berlin (TUB)",
-          "country": "Germany",
-          "code": "#40550 / 6",
-          "title": "Machine Learning 1",
-          "hostCredits": "9",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "20/01/2025",
-          "approvedBy": "יוסי אורן"
         },
         {
           "id": "4556",
@@ -5752,21 +4934,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "גיל שלו"
         },
         {
-          "id": "7743",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "Technical University of Darmstadt",
-          "country": "Germany",
-          "code": "18-kl-2020-vl",
-          "title": "Network SecurityConvex Optimization in Signal Processing and CommuMobile Communications",
-          "hostCredits": "666",
-          "bguCredits": "333",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Spring",
-          "approved": "28/10/2026",
-          "approvedBy": "גיל שלו"
-        },
-        {
           "id": "8052",
           "department": "Electrical & Computer Engineering",
           "listedAs": "Technical University of Darmstadt",
@@ -5949,21 +5116,6 @@ window.EXCHANGE_DATA = {
           "code": "18-pe2020",
           "title": "Convex Optimization in Signal Processing and Commu",
           "hostCredits": "6 CP",
-          "bguCredits": "3",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Other",
-          "approved": "20/04/2025",
-          "approvedBy": "גיל שלו"
-        },
-        {
-          "id": "5564",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "TU Dortmund University",
-          "country": "Germany",
-          "code": "18-ho-2040",
-          "title": "Microprocessor Systems",
-          "hostCredits": "4 CP",
           "bguCredits": "3",
           "type": "Elective Course",
           "instead": "",
@@ -6189,21 +5341,6 @@ window.EXCHANGE_DATA = {
       "name": "Politecnico di Torino",
       "courses": [
         {
-          "id": "3762",
-          "department": "Computer Science",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "01URWOV",
-          "title": "Advanced Machine Learning",
-          "hostCredits": "6",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "31/12/2024",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "6559",
           "department": "Computer Science",
           "listedAs": "POLITECNICO DI TORINO",
@@ -6264,81 +5401,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "גיל שלו"
         },
         {
-          "id": "4590",
-          "department": "Computer Engineering",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "01URNLM",
-          "title": "algorithms and data structures",
-          "hostCredits": "8",
-          "bguCredits": "3.5",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "22/01/2025",
-          "approvedBy": "גיל שלו"
-        },
-        {
-          "id": "5158",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "01URNLM",
-          "title": "Algorithms and data structures",
-          "hostCredits": "8",
-          "bguCredits": "3.5",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/02/2025",
-          "approvedBy": "גיל שלו"
-        },
-        {
-          "id": "6856",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "01URNLM",
-          "title": "Algorithms and data structures",
-          "hostCredits": "8",
-          "bguCredits": "3.5",
-          "type": "Mandatory Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "18/01/2026",
-          "approvedBy": "גיל שלו"
-        },
-        {
-          "id": "4728",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "37110341",
-          "title": "algorithms and data structures",
-          "hostCredits": "8",
-          "bguCredits": "37110341",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "26/01/2025",
-          "approvedBy": "גיל שלו"
-        },
-        {
-          "id": "4729",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "37110341",
-          "title": "algorithms and data structures",
-          "hostCredits": "8",
-          "bguCredits": "3.5",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "26/01/2025",
-          "approvedBy": "גיל שלו"
-        },
-        {
           "id": "7258",
           "department": "Electrical & Computer Engineering",
           "listedAs": "POLITECNICO DI TORINO",
@@ -6384,36 +5446,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "גיל שלו"
         },
         {
-          "id": "6871",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "05LSLWW",
-          "title": "Automatic Control",
-          "hostCredits": "6",
-          "bguCredits": "3.5",
-          "type": "Mandatory Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "19/01/2026",
-          "approvedBy": "גיל שלו"
-        },
-        {
-          "id": "4322",
-          "department": "industrial engineering, mechanical engineering, computer engineering, architecture",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "06LSLLM",
-          "title": "Automatic Control",
-          "hostCredits": "10",
-          "bguCredits": "",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "18/01/2025",
-          "approvedBy": "אדיר אבן"
-        },
-        {
           "id": "6948",
           "department": "Computer Science",
           "listedAs": "POLITECNICO DI TORINO",
@@ -6429,21 +5461,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "4325",
-          "department": "industrial engineering, mechanical engineering, computer engineering, architecture",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "01HFPOV",
-          "title": "Cloud Computing Technologies",
-          "hostCredits": "6",
-          "bguCredits": "",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "18/01/2025",
-          "approvedBy": "אדיר אבן"
-        },
-        {
           "id": "7462",
           "department": "Computer Science",
           "listedAs": "POLITECNICO DI TORINO",
@@ -6456,36 +5473,6 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "16/02/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "237",
-          "department": "Computer Science",
-          "listedAs": "Politecnico di Torino (PoliTo)",
-          "country": "Italy",
-          "code": "010TWOV",
-          "title": "Computer network technologies and services",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "02/08/2020",
-          "approvedBy": "ד\"ר עדן כלמטץ"
-        },
-        {
-          "id": "6561",
-          "department": "Computer Science",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "01OTWYG",
-          "title": "Computer network technologies and services",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "12/01/2026",
           "approvedBy": "מאיר גולדברג"
         },
         {
@@ -6504,51 +5491,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "4589",
-          "department": "Computer Engineering",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "08KSILM",
-          "title": "computer networks",
-          "hostCredits": "8",
-          "bguCredits": "3.5",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "22/01/2025",
-          "approvedBy": "גיל שלו"
-        },
-        {
-          "id": "4956",
-          "department": "Computer Science",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "08KSILM",
-          "title": "Computer networks",
-          "hostCredits": "8",
-          "bguCredits": "4",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "29/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "5157",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "08KSILM",
-          "title": "Computer networks",
-          "hostCredits": "8",
-          "bguCredits": "3ץ5",
-          "type": "Mandatory Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/02/2025",
-          "approvedBy": "גיל שלו"
-        },
-        {
           "id": "7046",
           "department": "Electrical & Computer Engineering",
           "listedAs": "POLITECNICO DI TORINO",
@@ -6561,21 +5503,6 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "28/01/2026",
-          "approvedBy": "גיל שלו"
-        },
-        {
-          "id": "7044",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "OBKSIVE",
-          "title": "Computer networks",
-          "hostCredits": "8",
-          "bguCredits": "3.5",
-          "type": "Mandatory Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "26/01/2026",
           "approvedBy": "גיל שלו"
         },
         {
@@ -6699,21 +5626,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "4591",
-          "department": "Computer Engineering",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "02MTKNX",
-          "title": "electromagnetic fields",
-          "hostCredits": "10",
-          "bguCredits": "3.5",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "22/01/2025",
-          "approvedBy": "גיל שלו"
-        },
-        {
           "id": "5160",
           "department": "Electrical & Computer Engineering",
           "listedAs": "POLITECNICO DI TORINO",
@@ -6756,21 +5668,6 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "22/01/2025",
-          "approvedBy": "גיל שלו"
-        },
-        {
-          "id": "5159",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "04OIGLP",
-          "title": "electronic circuits",
-          "hostCredits": "8",
-          "bguCredits": "5.5",
-          "type": "Mandatory Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/02/2025",
           "approvedBy": "גיל שלו"
         },
         {
@@ -6846,21 +5743,6 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "12/01/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "3761",
-          "department": "Computer Science",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "02TYMUV",
-          "title": "Information Systems Security",
-          "hostCredits": "8",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "31/12/2024",
           "approvedBy": "מאיר גולדברג"
         },
         {
@@ -6954,36 +5836,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "אדיר אבן"
         },
         {
-          "id": "7254",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "020GGLM",
-          "title": "Signal Analysis and Processing",
-          "hostCredits": "8",
-          "bguCredits": "4",
-          "type": "Mandatory Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "08/02/2026",
-          "approvedBy": "גיל שלו"
-        },
-        {
-          "id": "4955",
-          "department": "Computer Science",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "02OGGLM",
-          "title": "Signal analysis and processing",
-          "hostCredits": "8",
-          "bguCredits": "4",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "29/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "7794",
           "department": "Electrical & Computer Engineering",
           "listedAs": "POLITECNICO DI TORINO",
@@ -6996,51 +5848,6 @@ window.EXCHANGE_DATA = {
           "instead": "מבוא לעיבוד אותות",
           "semester": "Fall",
           "approved": "09/08/2026",
-          "approvedBy": "גיל שלו"
-        },
-        {
-          "id": "7042",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "02OGGYE",
-          "title": "Signal analysis and processing",
-          "hostCredits": "8",
-          "bguCredits": "4",
-          "type": "Mandatory Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "27/01/2026",
-          "approvedBy": "גיל שלו"
-        },
-        {
-          "id": "4586",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "36113321",
-          "title": "Signal analysis and processing",
-          "hostCredits": "8",
-          "bguCredits": "4",
-          "type": "Mandatory Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "22/01/2025",
-          "approvedBy": "גיל שלו"
-        },
-        {
-          "id": "5161",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "POLITECNICO DI TORINO",
-          "country": "Italy",
-          "code": "02OGGLM",
-          "title": "Signal analysis and processing.",
-          "hostCredits": "8",
-          "bguCredits": "4",
-          "type": "Mandatory Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/02/2025",
           "approvedBy": "גיל שלו"
         },
         {
@@ -7160,21 +5967,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "295",
-          "department": "Computer Science",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "10589621",
-          "title": "Advanced Machine Learning",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/12/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
-        },
-        {
           "id": "7464",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
@@ -7250,21 +6042,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "ד\"ר מאיר גולדברג"
         },
         {
-          "id": "298",
-          "department": "Computer Science",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "1041792",
-          "title": "Biometric systems",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/12/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
-        },
-        {
           "id": "4157",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
@@ -7325,21 +6102,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "303",
-          "department": "Computer Science",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "1047617",
-          "title": "Computer network performance",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/12/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
-        },
-        {
           "id": "7465",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
@@ -7353,21 +6115,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "16/02/2026",
           "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "304",
-          "department": "Computer Science",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "1047618",
-          "title": "Computer vision",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/12/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
         },
         {
           "id": "4401",
@@ -7385,36 +6132,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "305",
-          "department": "Computer Science",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "1047622",
-          "title": "Cryptography",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/12/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
-        },
-        {
-          "id": "4098",
-          "department": "Applied Computer Science and Artificial Intelligence , Cybersecurity",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "1047622",
-          "title": "Cryptography",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "14/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "4152",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
@@ -7427,36 +6144,6 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "15/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "306",
-          "department": "Computer Science",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "10595532",
-          "title": "Cybersecurity",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/12/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
-        },
-        {
-          "id": "4097",
-          "department": "Applied Computer Science and Artificial Intelligence , Cybersecurity",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "10595532",
-          "title": "Cybersecurity",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "14/01/2025",
           "approvedBy": "מאיר גולדברג"
         },
         {
@@ -7535,21 +6222,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "310",
-          "department": "Computer Science",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "1047624",
-          "title": "Distributed Systems",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/12/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
-        },
-        {
           "id": "4393",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
@@ -7563,21 +6235,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "20/01/2025",
           "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "313",
-          "department": "Computer Science",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "1047627",
-          "title": "Foundations of Data Science",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/12/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
         },
         {
           "id": "4399",
@@ -7622,36 +6279,6 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "15/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "317",
-          "department": "Computer Science",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "1047635",
-          "title": "Machine learning",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/12/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
-        },
-        {
-          "id": "4100",
-          "department": "Applied Computer Science and Artificial Intelligence , Cybersecurity",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "1047635",
-          "title": "Machine Learning",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "14/01/2025",
           "approvedBy": "מאיר גולדברג"
         },
         {
@@ -7700,21 +6327,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "319",
-          "department": "Computer Science",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "1047640",
-          "title": "NETWORK ALGORITHMS-",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/12/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
-        },
-        {
           "id": "4993",
           "department": "cognitive and brain sciences, computer sciences",
           "listedAs": "Sapienza University of Rome",
@@ -7743,21 +6355,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "30/01/2025",
           "approvedBy": "דניאל גיטלר"
-        },
-        {
-          "id": "320",
-          "department": "Computer Science",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "10595533",
-          "title": "Optimization",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/12/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
         },
         {
           "id": "4400",
@@ -7820,21 +6417,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "322",
-          "department": "Computer Science",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "1047642",
-          "title": "Security in software applications",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/12/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
-        },
-        {
           "id": "4153",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
@@ -7848,21 +6430,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "15/01/2025",
           "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "325",
-          "department": "Computer Science",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "10595534",
-          "title": "Web and Software Architecture",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "03/12/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
         },
         {
           "id": "4395",
@@ -8025,21 +6592,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "4431",
-          "department": "Computer Science",
-          "listedAs": "University of Genova",
-          "country": "Italy",
-          "code": "86800",
-          "title": "virtualization and cloud computing",
-          "hostCredits": "6",
-          "bguCredits": "3",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "20/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "7373",
           "department": "Computer Science",
           "listedAs": "University of Genova",
@@ -8108,21 +6660,6 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "20/01/2025",
           "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "544",
-          "department": "Computer Science",
-          "listedAs": "University of Trento",
-          "country": "Italy",
-          "code": "145777",
-          "title": "Applied Cryptography",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "05/08/2023",
-          "approvedBy": "ד\"ר מאיר גולדברג"
         },
         {
           "id": "7170",
@@ -8200,21 +6737,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "4414",
-          "department": "Computer Science",
-          "listedAs": "University of Trento",
-          "country": "Italy",
-          "code": "145996",
-          "title": "Embedded Software for the Internet of Things",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "20/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "4413",
           "department": "Computer Science",
           "listedAs": "University of Trento",
@@ -8242,21 +6764,6 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "18/10/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "4422",
-          "department": "Computer Science",
-          "listedAs": "University of Trento",
-          "country": "Italy",
-          "code": "146130",
-          "title": "Fundamentals of robotics",
-          "hostCredits": "12",
-          "bguCredits": "6",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "20/01/2025",
           "approvedBy": "מאיר גולדברג"
         },
         {
@@ -8341,21 +6848,6 @@ window.EXCHANGE_DATA = {
           "country": "Italy",
           "code": "145614",
           "title": "Multimedia Data Security",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "05/08/2023",
-          "approvedBy": "ד\"ר מאיר גולדברג"
-        },
-        {
-          "id": "551",
-          "department": "Computer Science",
-          "listedAs": "University of Trento",
-          "country": "Italy",
-          "code": "146058",
-          "title": "Networking",
           "hostCredits": "6",
           "bguCredits": "4",
           "type": "",
@@ -8555,51 +7047,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "3267",
-          "department": "Electrical and Computer Engineering",
-          "listedAs": "Univeristy of Seoul",
-          "country": "South Korea",
-          "code": "",
-          "title": "Artificial Intelligence",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "02/04/2024",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "3757",
-          "department": "School of Electrical and Computer Engineering, Office of Int'l Affairs(OIA)",
-          "listedAs": "University of Seoul",
-          "country": "Korea",
-          "code": "40087",
-          "title": "Artificial Intelligence",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "31/12/2024",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "4958",
-          "department": "Computer Science",
-          "listedAs": "University of Seoul",
-          "country": "Korea",
-          "code": "40087",
-          "title": "Artificial Intelligence",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "29/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "6214",
           "department": "Computer Science",
           "listedAs": "University of Seoul (UOS)",
@@ -8612,36 +7059,6 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "28/12/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "6212",
-          "department": "Computer Science",
-          "listedAs": "University of Seoul (UOS)",
-          "country": "Korea",
-          "code": "71020",
-          "title": "Artificial Intelligence",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "28/12/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "4960",
-          "department": "Computer Science",
-          "listedAs": "University of Seoul",
-          "country": "Korea",
-          "code": "40166",
-          "title": "Artificial Intelligence for Cellular Communication",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "29/01/2025",
           "approvedBy": "מאיר גולדברג"
         },
         {
@@ -8717,36 +7134,6 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "22/09/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "3755",
-          "department": "School of Electrical and Computer Engineering, Office of Int'l Affairs(OIA)",
-          "listedAs": "University of Seoul",
-          "country": "Korea",
-          "code": "01960",
-          "title": "Beginning Korean Language I",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "31/12/2024",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "4957",
-          "department": "Computer Science",
-          "listedAs": "University of Seoul",
-          "country": "Korea",
-          "code": "01960",
-          "title": "Beginning Korean Language I",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "General Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "29/01/2025",
           "approvedBy": "מאיר גולדברג"
         },
         {
@@ -8885,21 +7272,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "3760",
-          "department": "School of Electrical and Computer Engineering, Office of Int'l Affairs(OIA)",
-          "listedAs": "University of Seoul",
-          "country": "Korea",
-          "code": "90207",
-          "title": "Global Marketing Management",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "31/12/2024",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "6331",
           "department": "Computer Science",
           "listedAs": "University of Seoul (UOS)",
@@ -8990,36 +7362,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "5843",
-          "department": "Computer Science",
-          "listedAs": "University of Seoul",
-          "country": "Korea",
-          "code": "90003",
-          "title": "Korean Tradition and Culture",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "General Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "27/07/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "6334",
-          "department": "Computer Science",
-          "listedAs": "University of Seoul (UOS)",
-          "country": "Korea",
-          "code": "90003",
-          "title": "Korean Tradition and Culture",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "General Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "04/01/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "7389",
           "department": "Computer Science",
           "listedAs": "University of Seoul (UOS)",
@@ -9080,21 +7422,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "3274",
-          "department": "Electrical and Computer Engineering",
-          "listedAs": "Univeristy of Seoul",
-          "country": "South Korea",
-          "code": "",
-          "title": "Politics and Diplomacy of the Two Koreas",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "02/04/2024",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "3759",
           "department": "School of Electrical and Computer Engineering, Office of Int'l Affairs(OIA)",
           "listedAs": "University of Seoul",
@@ -9137,36 +7464,6 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "22/09/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "3758",
-          "department": "School of Electrical and Computer Engineering, Office of Int'l Affairs(OIA)",
-          "listedAs": "University of Seoul",
-          "country": "Korea",
-          "code": "90219",
-          "title": "Special Issues in Entrepreneurship and Innovation",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "31/12/2024",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "5840",
-          "department": "Computer Science",
-          "listedAs": "University of Seoul",
-          "country": "Korea",
-          "code": "90219",
-          "title": "Special Issues in Entrepreneurship and Innovation",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "General Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "27/07/2025",
           "approvedBy": "מאיר גולדברג"
         },
         {
@@ -9504,21 +7801,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "גיל שלו"
         },
         {
-          "id": "7244",
-          "department": "Computer Science",
-          "listedAs": "Tecnologico de Monterrey",
-          "country": "Mexico",
-          "code": "TC2003B",
-          "title": "Project Management of Analytical Platforms",
-          "hostCredits": "4",
-          "bguCredits": "4",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "08/02/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "7387",
           "department": "Computer Science",
           "listedAs": "Tecnologico de Monterrey",
@@ -9817,21 +8099,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "6570",
-          "department": "Computer Science",
-          "listedAs": "Temple University",
-          "country": "United States",
-          "code": "STAT 3503",
-          "title": "Applied Statistics and Data Science",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "12/01/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "6808",
           "department": "Electrical & Computer Engineering",
           "listedAs": "Temple University",
@@ -9892,21 +8159,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "6568",
-          "department": "Computer Science",
-          "listedAs": "Temple University",
-          "country": "United States",
-          "code": "MATH 1033",
-          "title": "Computing in MATLAB",
-          "hostCredits": "1.5",
-          "bguCredits": "1.5",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "12/01/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "6565",
           "department": "Computer Science",
           "listedAs": "Temple University",
@@ -9937,21 +8189,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "מאיר גולדברג"
         },
         {
-          "id": "6567",
-          "department": "Computer Science",
-          "listedAs": "Temple University",
-          "country": "United States",
-          "code": "STAT 3508",
-          "title": "Data Management, Missing Data, and Outlier Analysi",
-          "hostCredits": "3",
-          "bguCredits": "3",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "12/01/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "6595",
           "department": "Computer Sciences",
           "listedAs": "Temple University",
@@ -9961,21 +8198,6 @@ window.EXCHANGE_DATA = {
           "hostCredits": "4",
           "bguCredits": "4",
           "type": "General Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "12/01/2026",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
-          "id": "6564",
-          "department": "Computer Science",
-          "listedAs": "Temple University",
-          "country": "United States",
-          "code": "MATH 3046",
-          "title": "Differential Equations with Computer Lab",
-          "hostCredits": "4",
-          "bguCredits": "4",
-          "type": "Elective Course",
           "instead": "",
           "semester": "Fall",
           "approved": "12/01/2026",
@@ -9994,21 +8216,6 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "10/03/2026",
-          "approvedBy": "גיל שלו"
-        },
-        {
-          "id": "6809",
-          "department": "Electrical & Computer Engineering",
-          "listedAs": "Temple University",
-          "country": "United States",
-          "code": "ECE 5514",
-          "title": "Digital Signal Processing",
-          "hostCredits": "3",
-          "bguCredits": "4",
-          "type": "Mandatory Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "15/01/2026",
           "approvedBy": "גיל שלו"
         },
         {
@@ -10057,21 +8264,6 @@ window.EXCHANGE_DATA = {
           "approvedBy": "ד\"ר מאיר גולדברג"
         },
         {
-          "id": "335",
-          "department": "Computer Science",
-          "listedAs": "Temple University",
-          "country": "USA",
-          "code": "CIS 4526",
-          "title": "Foundations of machine learning",
-          "hostCredits": "3",
-          "bguCredits": "1.5",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "02/02/2022",
-          "approvedBy": "ד\"ר מאיר גולדברג"
-        },
-        {
           "id": "6717",
           "department": "Computer Science",
           "listedAs": "Temple University",
@@ -10093,21 +8285,6 @@ window.EXCHANGE_DATA = {
           "country": "USA",
           "code": "CIS 3203",
           "title": "Introduction to Artificial Intelligence",
-          "hostCredits": "4",
-          "bguCredits": "2",
-          "type": "",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "02/02/2022",
-          "approvedBy": "ד\"ר מאיר גולדברג"
-        },
-        {
-          "id": "337",
-          "department": "Computer Science",
-          "listedAs": "Temple University",
-          "country": "USA",
-          "code": "CIS 4345",
-          "title": "Introduction to cloud computing",
           "hostCredits": "4",
           "bguCredits": "2",
           "type": "",
@@ -10265,14 +8442,24 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "12/01/2026",
           "approvedBy": "מאיר גולדברג"
-        },
+        }
+      ],
+      "listedAs": [
+        "Temple University"
+      ]
+    },
+    {
+      "id": "university-of-connecticut",
+      "country": "United States",
+      "name": "University of Connecticut",
+      "courses": [
         {
-          "id": "6569",
+          "id": "6573",
           "department": "Computer Science",
-          "listedAs": "Temple University",
+          "listedAs": "University of Connecticut",
           "country": "United States",
-          "code": "STAT 3504",
-          "title": "Time Series and Forecasting Models",
+          "code": "CSE4705",
+          "title": "Artificial Intelligence",
           "hostCredits": "3",
           "bguCredits": "3",
           "type": "Elective Course",
@@ -10280,11 +8467,243 @@ window.EXCHANGE_DATA = {
           "semester": "Fall",
           "approved": "12/01/2026",
           "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "6577",
+          "department": "Computer Science",
+          "listedAs": "University of Connecticut",
+          "country": "United States",
+          "code": "CSE3150",
+          "title": "C++ Essentials",
+          "hostCredits": "3",
+          "bguCredits": "3",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "12/01/2026",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "7856",
+          "department": "Computer Sciences",
+          "listedAs": "University of Connecticut",
+          "country": "United States",
+          "code": "CAMS1103",
+          "title": "Classical Mythology",
+          "hostCredits": "3",
+          "bguCredits": "3",
+          "type": "General Course",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "16/09/2026",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "7837",
+          "department": "Computer Sciences",
+          "listedAs": "University of Connecticut",
+          "country": "United States",
+          "code": "MATH 2410Q",
+          "title": "Elementary Differential Equations",
+          "hostCredits": "3",
+          "bguCredits": "3",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "07/09/2026",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "6571",
+          "department": "Computer Science",
+          "listedAs": "University of Connecticut",
+          "country": "United States",
+          "code": "ECON1000",
+          "title": "Essentials of Economics",
+          "hostCredits": "3",
+          "bguCredits": "3",
+          "type": "General Course",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "12/01/2026",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "6576",
+          "department": "Computer Science",
+          "listedAs": "University of Connecticut",
+          "country": "United States",
+          "code": "PSYC1100",
+          "title": "General Psychology I",
+          "hostCredits": "3",
+          "bguCredits": "3",
+          "type": "General Course",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "12/01/2026",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "6574",
+          "department": "Computer Science",
+          "listedAs": "University of Connecticut",
+          "country": "United States",
+          "code": "CSE4820",
+          "title": "Introduction to Machine Learning",
+          "hostCredits": "3",
+          "bguCredits": "3",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "12/01/2026",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "6572",
+          "department": "Computer Science",
+          "listedAs": "University of Connecticut",
+          "country": "United States",
+          "code": "PHYS1020Q",
+          "title": "Introductory Astronomy",
+          "hostCredits": "3",
+          "bguCredits": "3",
+          "type": "General Course",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "12/01/2026",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "444",
+          "department": "Computer Science",
+          "listedAs": "University of Connecticut",
+          "country": "USA",
+          "code": "",
+          "title": "Mobile Application Development",
+          "hostCredits": "3",
+          "bguCredits": "1.5",
+          "type": "",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "02/08/2022",
+          "approvedBy": "ד\"ר מאיר גולדברג"
+        },
+        {
+          "id": "445",
+          "department": "Computer Science",
+          "listedAs": "University of Connecticut",
+          "country": "USA",
+          "code": "",
+          "title": "Networked Embedded Systems",
+          "hostCredits": "3",
+          "bguCredits": "1.5",
+          "type": "",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "02/08/2022",
+          "approvedBy": "ד\"ר מאיר גולדברג"
+        },
+        {
+          "id": "446",
+          "department": "Computer Science",
+          "listedAs": "University of Connecticut",
+          "country": "USA",
+          "code": "",
+          "title": "Parallel Systems",
+          "hostCredits": "3",
+          "bguCredits": "1.5",
+          "type": "",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "02/08/2022",
+          "approvedBy": "ד\"ר מאיר גולדברג"
+        },
+        {
+          "id": "6575",
+          "department": "Computer Science",
+          "listedAs": "University of Connecticut",
+          "country": "United States",
+          "code": "PHIL1102",
+          "title": "Philosophy and Logic",
+          "hostCredits": "3",
+          "bguCredits": "3",
+          "type": "General Course",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "12/01/2026",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "447",
+          "department": "Computer Science",
+          "listedAs": "University of Connecticut",
+          "country": "USA",
+          "code": "",
+          "title": "Philosophy and Social Ethics",
+          "hostCredits": "3",
+          "bguCredits": "1.5",
+          "type": "",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "02/08/2022",
+          "approvedBy": "ד\"ר מאיר גולדברג"
+        },
+        {
+          "id": "448",
+          "department": "Computer Science",
+          "listedAs": "University of Connecticut",
+          "country": "USA",
+          "code": "",
+          "title": "Principles of Databases",
+          "hostCredits": "3",
+          "bguCredits": "1.5",
+          "type": "",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "02/08/2022",
+          "approvedBy": "ד\"ר מאיר גולדברג"
+        },
+        {
+          "id": "449",
+          "department": "Computer Science",
+          "listedAs": "University of Connecticut",
+          "country": "USA",
+          "code": "",
+          "title": "Problems of Philosophy",
+          "hostCredits": "3",
+          "bguCredits": "1.5",
+          "type": "",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "02/08/2022",
+          "approvedBy": "ד\"ר מאיר גולדברג"
+        },
+        {
+          "id": "7838",
+          "department": "Computer Sciences",
+          "listedAs": "University of Connecticut",
+          "country": "United States",
+          "code": "HEJS1103",
+          "title": "Who Are the Jews? Jewish Identity through the Ages",
+          "hostCredits": "3",
+          "bguCredits": "3",
+          "type": "General Course",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "07/09/2026",
+          "approvedBy": "מאיר גולדברג"
         }
       ],
       "listedAs": [
-        "Temple University"
+        "University of Connecticut"
       ]
+    },
+    {
+      "id": "universidad-ort-uruguay",
+      "country": "Uruguay",
+      "name": "Universidad ORT Uruguay",
+      "courses": [],
+      "listedAs": []
     }
   ],
   "excluded": [
@@ -10305,11 +8724,6 @@ window.EXCHANGE_DATA = {
     },
     {
       "name": "Drexel University",
-      "country": "USA",
-      "count": 19
-    },
-    {
-      "name": "University of Connecticut",
       "country": "USA",
       "count": 19
     },

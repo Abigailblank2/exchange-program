@@ -172,7 +172,7 @@ function renderSummary() {
   const matched = data.universities.reduce((sum, uni) => sum + uni.courses.length, 0);
   const withCourses = data.universities.filter((uni) => uni.courses.length).length;
   els.summary.textContent = `${matched} approved courses at ${withCourses} partner universities. ${data.universities.length - withCourses} other partners in the options list have no computer science courses in this file. Hide a university or rate it; that stays in this browser.`;
-  els.note.textContent = data.note + " A course is listed only when its host university appears in that options file. Different spellings of the same school were kept together: TU Berlin with Technical University of Berlin, Politecnico di Torino with PoliTo, the three University of Seoul spellings, and Charles University Prague with its Czech name. University of Torino was left out because it is not Politecnico di Torino.";
+  els.note.textContent = data.note + " Different spellings of the same school were kept together: TU Berlin with Technical University of Berlin, Politecnico di Torino with PoliTo, the three University of Seoul spellings, and Charles University Prague with its Czech name. University of Torino was left out because it is not Politecnico di Torino.";
   const excludedCount = data.excluded.reduce((sum, item) => sum + item.count, 0);
   els.excludedSummary.textContent = `${excludedCount} courses at ${data.excluded.length} universities were left out because those universities are not in the options file`;
   els.excluded.innerHTML = `<table class="excluded-table"><thead><tr><th>University in the course file</th><th>Country</th><th>Courses</th></tr></thead><tbody>

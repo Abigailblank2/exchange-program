@@ -19,6 +19,7 @@ PARTNERS = [
     ("Brazil", "University of Fortaleza"),
     ("Canada", "McGill University"),
     ("Canada", "Queen's University"),
+    ("Canada", "Huron University"),
     ("Czech Republic", "Charles University Prague"),
     ("Czech Republic", "Masaryk University"),
     ("Georgia", "Georgian Institute of Public Affairs"),
@@ -63,6 +64,8 @@ PARTNERS = [
     ("Taiwan", "National Tsing Hua University"),
     ("United Kingdom", "University of Essex"),
     ("United States", "Temple University"),
+    ("United States", "University of Connecticut"),
+    ("Uruguay", "Universidad ORT Uruguay"),
 ]
 
 # Course-file spellings that are the same institution as a partner above.
@@ -96,6 +99,9 @@ ALIASES = {
     "University of Groningen": "University of Groningen",
     "University of Essex": "University of Essex",
     "Temple University": "Temple University",
+    "University of Connecticut": "University of Connecticut",
+    "Universidad ORT Uruguay": "Universidad ORT Uruguay",
+    "Huron University": "Huron University",
 }
 
 
@@ -124,6 +130,33 @@ def cell(value):
 
 def slug(name):
     return norm(name).replace(" ", "-")
+
+
+def approved_on(value):
+    text = str(value or "").strip()
+    for fmt in ("%d/%m/%Y", "%d/%m/%y"):
+        try:
+            return datetime.strptime(text, fmt)
+        except ValueError:
+            continue
+    return datetime.min
+
+
+def keep_latest(courses):
+    """Same course title at one university: keep the newest approval."""
+    best = {}
+    dropped = 0
+    for course in courses:
+        key = norm(course["title"]) or f"id:{course['id']}"
+        current = best.get(key)
+        rank = (approved_on(course["approved"]), int(course["id"] or 0))
+        if current is None or rank > current[0]:
+            if current is not None:
+                dropped += 1
+            best[key] = (rank, course)
+        else:
+            dropped += 1
+    return [item[1] for item in best.values()], dropped
 
 
 def main():
@@ -175,7 +208,11 @@ def main():
             item["count"] += 1
 
     semester_order = {"Fall": 0, "Spring": 1, "Other": 2}
+    dropped_total = 0
     for uni in by_name.values():
+        kept, dropped = keep_latest(uni["courses"])
+        dropped_total += dropped
+        uni["courses"] = kept
         uni["courses"].sort(key=lambda c: (semester_order.get(c["semester"], 9), c["title"].lower(), c["code"]))
         uni["listedAs"].sort()
 
@@ -186,9 +223,9 @@ def main():
     payload = {
         "generatedFrom": {
             "courses": "exchange-approved-courses.xlsx",
-            "universities": "STAStudiesAbroadSearchUniversity.pdf",
+            "universities": "STAStudiesAbroadSearchUniversity 20 November 2026",
         },
-        "note": "The university PDF is a printout that ends on page 12 of 13, in the middle of the Temple University row. Schools that appeared only on the missing last page are not included.",
+        "note": "Partner universities are the complete 20 November 2026 options list. A course is listed only when its host university is on that list. When the same course name appears more than once at one university, only the latest approval is kept.",
         "universities": universities,
         "excluded": sorted(excluded.values(), key=lambda item: (-item["count"], item["name"].lower())),
     }
@@ -204,6 +241,7 @@ def main():
     print("with courses", sum(1 for u in universities if u["courses"]))
     print("excluded courses", sum(item["count"] for item in excluded.values()))
     print("excluded universities", len(excluded))
+    print("duplicate titles removed", dropped_total)
     if unknown and set(unknown) - set(excluded):
         print("UNMAPPED", sorted(set(unknown)))
     for uni in universities:
