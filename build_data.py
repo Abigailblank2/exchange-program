@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Match approved CS courses to partner universities from the options export."""
 import json
+import re
 import unicodedata
 from datetime import datetime, date
 from openpyxl import load_workbook
@@ -142,21 +143,179 @@ def approved_on(value):
     return datetime.min
 
 
-def keep_latest(courses):
-    """Same course title at one university: keep the newest approval."""
-    best = {}
-    dropped = 0
-    for course in courses:
-        key = norm(course["title"]) or f"id:{course['id']}"
-        current = best.get(key)
-        rank = (approved_on(course["approved"]), int(course["id"] or 0))
-        if current is None or rank > current[0]:
-            if current is not None:
-                dropped += 1
-            best[key] = (rank, course)
+TYPE_PREFIXES = {"vo", "vu", "ps", "ue", "se", "uv"}
+STOPWORDS = {"a", "an", "the", "and", "of", "for", "to", "in", "on", "with", "de", "di", "dei", "del"}
+BOILERPLATE = {"catalogo", "corsi", "corso", "insegnamento", "laurea", "magistrale", "triennale"}
+ROMAN = {"i": "1", "ii": "2", "iii": "3", "iv": "4"}
+
+
+def edit_distance(left, right):
+    if left == right:
+        return 0
+    if abs(len(left) - len(right)) > 3:
+        return 99
+    prev2 = None
+    prev = list(range(len(right) + 1))
+    for i, ca in enumerate(left, 1):
+        curr = [i]
+        for j, cb in enumerate(right, 1):
+            cost = 0 if ca == cb else 1
+            best = min(prev[j] + 1, curr[j - 1] + 1, prev[j - 1] + cost)
+            if prev2 is not None and ca == right[j - 2] and left[i - 2] == cb:
+                best = min(best, prev2[j - 2] + 1)
+            curr.append(best)
+        prev2 = prev
+        prev = curr
+    return prev[-1]
+
+
+def close_token(left, right):
+    if left == right:
+        return True
+    if left.isdigit() or right.isdigit():
+        return False
+    distance = edit_distance(left, right)
+    if distance <= 1:
+        return True
+    if distance <= 2 and min(len(left), len(right)) >= 8:
+        return True
+    short, long = (left, right) if len(left) <= len(right) else (right, left)
+    return len(short) >= 6 and long.startswith(short) and len(long) - len(short) <= 4
+
+
+def course_tokens(title):
+    text = norm(title)
+    text = re.sub(r"([a-z])(\d)", r"\1 \2", text)
+    text = re.sub(r"(\d)([a-z])", r"\1 \2", text)
+    raw = []
+    for token in text.split():
+        token = ROMAN.get(token, token)
+        if len(token) > 4 and token.endswith("s") and not token.endswith("ss"):
+            token = token[:-1]
+        raw.append(token)
+    prefix = raw[0] if raw and raw[0] in TYPE_PREFIXES else ""
+    body = raw[1:] if prefix else raw
+    numbers = []
+    words = []
+    for token in body:
+        if token in STOPWORDS or token in BOILERPLATE:
+            continue
+        if token.isdigit():
+            if len(token) <= 2:
+                numbers.append(token)
         else:
-            dropped += 1
-    return [item[1] for item in best.values()], dropped
+            words.append(token)
+    return prefix, tuple(numbers), words
+
+
+def code_key(course):
+    key = re.sub(r"[^a-z0-9]", "", norm(course.get("code")))
+    return key if len(key) >= 4 else ""
+
+
+def tokens_match(left, right):
+    if len(left) != len(right) or not left:
+        return False
+    unused = right[:]
+    for token in left:
+        found = next((i for i, other in enumerate(unused) if close_token(token, other)), None)
+        if found is None:
+            return False
+        unused.pop(found)
+    return True
+
+
+def subset_match(left, right):
+    if not left or not right:
+        return False
+    short, long = (left, right) if len(left) <= len(right) else (right, left)
+    if len(long) - len(short) > 2:
+        return False
+    unused = long[:]
+    for token in short:
+        found = next((i for i, other in enumerate(unused) if close_token(token, other)), None)
+        if found is None:
+            return False
+        unused.pop(found)
+    companions = {"exercise", "lab", "tutorial", "seminar", "uebung", "ubung"}
+    return not any(token in companions for token in unused)
+
+
+def same_course(left, right):
+    prefix_a, numbers_a, words_a = course_tokens(left["title"])
+    prefix_b, numbers_b, words_b = course_tokens(right["title"])
+    if not words_a or not words_b:
+        return False
+    if numbers_a != numbers_b:
+        return False
+    if prefix_a != prefix_b:
+        if prefix_a and prefix_b:
+            return False
+        if code_key(left) == "" or code_key(left) != code_key(right):
+            return False
+    if tokens_match(words_a, words_b):
+        return True
+    return code_key(left) != "" and code_key(left) == code_key(right) and subset_match(words_a, words_b)
+
+
+def keep_latest(courses):
+    """Within one university, collapse near-duplicate names and keep the newest approval."""
+    parent = list(range(len(courses)))
+
+    def find(index):
+        while parent[index] != index:
+            parent[index] = parent[parent[index]]
+            index = parent[index]
+        return index
+
+    def unite(left, right):
+        left, right = find(left), find(right)
+        if left != right:
+            parent[right] = left
+
+    for i in range(len(courses)):
+        for j in range(i + 1, len(courses)):
+            if same_course(courses[i], courses[j]):
+                unite(i, j)
+
+    groups = {}
+    for index, course in enumerate(courses):
+        groups.setdefault(find(index), []).append(course)
+
+    kept = []
+    dropped = 0
+    grouped = []
+    for group in groups.values():
+        group.sort(key=lambda course: (approved_on(course["approved"]), int(course["id"] or 0)), reverse=True)
+        chosen = dict(group[0])
+        chosen["title"] = preferred_title(group, group[0])
+        kept.append(chosen)
+        grouped.append(group)
+        dropped += len(group) - 1
+    return kept, dropped, grouped
+
+
+def preferred_title(group, chosen):
+    """Keep the newest approval, but avoid a truncated or catalog title when a clearer one exists."""
+    clean = [course for course in group if "catalogo" not in norm(course["title"])]
+    pool = clean or [chosen]
+
+    def truncated(title):
+        words = course_tokens(title)[2]
+        for other in pool:
+            if other["title"] == title:
+                continue
+            other_words = course_tokens(other["title"])[2]
+            for token in words:
+                if any(len(token) >= 6 and word.startswith(token) and len(word) > len(token) for word in other_words):
+                    return True
+        return False
+
+    intact = [course for course in pool if not truncated(course["title"])]
+    options = intact or pool
+    if chosen in options:
+        return chosen["title"]
+    return max(options, key=lambda course: len(course["title"]))["title"]
 
 
 def main():
@@ -210,7 +369,7 @@ def main():
     semester_order = {"Fall": 0, "Spring": 1, "Other": 2}
     dropped_total = 0
     for uni in by_name.values():
-        kept, dropped = keep_latest(uni["courses"])
+        kept, dropped, _groups = keep_latest(uni["courses"])
         dropped_total += dropped
         uni["courses"] = kept
         uni["courses"].sort(key=lambda c: (semester_order.get(c["semester"], 9), c["title"].lower(), c["code"]))
@@ -225,7 +384,7 @@ def main():
             "courses": "exchange-approved-courses.xlsx",
             "universities": "STAStudiesAbroadSearchUniversity 20 November 2026",
         },
-        "note": "Partner universities are the complete 20 November 2026 options list. A course is listed only when its host university is on that list. When the same course name appears more than once at one university, only the latest approval is kept.",
+        "note": "Partner universities are the complete 20 November 2026 options list. A course is listed only when its host university is on that list. When the same course appears more than once at one university, including small differences in spelling, only the latest approval is kept.",
         "universities": universities,
         "excluded": sorted(excluded.values(), key=lambda item: (-item["count"], item["name"].lower())),
     }
