@@ -312,6 +312,42 @@ h1 {
 
 .picked-note { color: var(--teal); }
 
+.note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.note-input {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 10px;
+  border: 1px dashed #d5cbbd;
+  border-radius: 8px;
+  background: transparent;
+  font-size: 0.86rem;
+}
+
+.note-input::placeholder { color: #9a9185; }
+.note-input.has-text { border-style: solid; background: white; }
+.note-input:focus { outline: 2px solid var(--teal); border-color: var(--teal); background: white; }
+
+.note-link {
+  flex: none;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--teal-soft);
+  color: var(--teal);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.note-link:hover { background: #d3ebe7; }
+.note-link:focus-visible { outline: 2px solid var(--teal); }
+
 .views {
   display: flex;
   gap: 6px;

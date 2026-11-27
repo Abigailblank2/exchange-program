@@ -24,6 +24,7 @@ const state = {
   ratings: {},
   hidden: new Set(),
   picked: new Set(),
+  notes: {},
 };
 
 const els = {
@@ -58,10 +59,12 @@ function loadStore() {
     state.ratings = saved.ratings || {};
     state.hidden = new Set(saved.hidden || []);
     state.picked = new Set(saved.picked || []);
+    state.notes = saved.notes || {};
   } catch {
     state.ratings = {};
     state.hidden = new Set();
     state.picked = new Set();
+    state.notes = {};
   }
 }
 
@@ -70,7 +73,24 @@ function saveStore() {
     ratings: state.ratings,
     hidden: [...state.hidden],
     picked: [...state.picked],
+    notes: state.notes,
   }));
+}
+
+function noteUrl(text) {
+  const match = String(text || "").match(/(?:https?:\/\/|www\.)[^\s<>"']+/i);
+  if (!match) return "";
+  const raw = match[0].replace(/[.,;:)\]]+$/, "");
+  return /^https?:\/\//i.test(raw) ? raw : `https://${raw}`;
+}
+
+function noteHtml(course) {
+  const text = state.notes[course.id] || "";
+  const url = noteUrl(text);
+  return `<div class="note">
+    <input class="note-input${text ? " has-text" : ""}" type="text" data-note="${esc(course.id)}" value="${esc(text)}" placeholder="Add a note or a link to the syllabus" aria-label="Note for ${esc(course.title)}" autocomplete="off">
+    <a class="note-link" href="${esc(url)}" target="_blank" rel="noopener noreferrer"${url ? "" : " hidden"}>Open link</a>
+  </div>`;
 }
 
 function esc(value) {
@@ -88,7 +108,7 @@ function courseMatches(course) {
   if (state.type && state.type !== "__none" && course.type !== state.type) return false;
   const query = state.query.trim().toLowerCase();
   if (!query) return true;
-  return [course.title, course.code, course.department, course.instead, course.type, course.semester, course.approvedBy]
+  return [course.title, course.code, course.department, course.instead, course.type, course.semester, course.approvedBy, state.notes[course.id]]
     .join(" ")
     .toLowerCase()
     .includes(query);
@@ -217,6 +237,7 @@ function courseHtml(course, mode) {
       <h3>${esc(course.title || "Untitled course")}</h3>
       <p class="course-meta">${esc(meta)}</p>
       ${course.instead ? `<p class="instead">Replaces at BGU: ${esc(course.instead)}</p>` : ""}
+      ${noteHtml(course)}
     </div>
     <div class="course-side">
       <div class="credits">${credits || "Credits not recorded"}</div>
@@ -407,6 +428,26 @@ els.showEmpty.addEventListener("change", () => {
 els.showHidden.addEventListener("change", () => {
   state.showHidden = els.showHidden.checked;
   render();
+});
+
+document.body.addEventListener("input", (event) => {
+  const input = event.target.closest("[data-note]");
+  if (!input) return;
+  const id = input.dataset.note;
+  const text = input.value;
+  if (text.trim()) state.notes[id] = text;
+  else delete state.notes[id];
+  saveStore();
+  // The same course can be on screen twice (browse and selection), so keep every copy in step without re-rendering.
+  const url = noteUrl(text);
+  for (const other of document.querySelectorAll("[data-note]")) {
+    if (other.dataset.note !== id) continue;
+    if (other !== input) other.value = text;
+    other.classList.toggle("has-text", Boolean(text.trim()));
+    const link = other.parentElement.querySelector(".note-link");
+    link.hidden = !url;
+    if (url) link.href = url;
+  }
 });
 
 document.body.addEventListener("click", (event) => {
