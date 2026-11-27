@@ -1,9 +1,9 @@
 window.EXCHANGE_DATA = {
   "generatedFrom": {
     "courses": "exchange-approved-courses.xlsx",
-    "universities": "STAStudiesAbroadSearchUniversity 20 November 2026"
+    "universities": "STAStudiesAbroadSearchUniversity 27 November 2026"
   },
-  "note": "Partner universities are the complete 20 November 2026 options list. A course is listed only when its host university is on that list. When the same course appears more than once at one university, including small differences in spelling, only the latest approval is kept.",
+  "note": "Partner universities are the complete 27 November 2026 options list. A course is listed only when its host university is on that list. When the same course appears more than once at one university, including small differences in spelling, only the latest approval is kept.",
   "universities": [
     {
       "id": "universidad-torcuato-di-tella",
@@ -2790,6 +2790,46 @@ window.EXCHANGE_DATA = {
       "listedAs": []
     },
     {
+      "id": "sciences-po-paris",
+      "country": "France",
+      "name": "Sciences Po Paris",
+      "courses": [
+        {
+          "id": "5728",
+          "department": "Computer Science",
+          "listedAs": "Sciences Po Paris",
+          "country": "France",
+          "code": "DDRO 25A05",
+          "title": "AI Governance: Regulation, Gaps, and Alignment",
+          "hostCredits": "5",
+          "bguCredits": "4",
+          "type": "General Course",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "08/07/2025",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "5727",
+          "department": "Computer Science",
+          "listedAs": "Sciences Po Paris",
+          "country": "France",
+          "code": "DECO 25A43",
+          "title": "Between Opinion and Truth: The Art of Reasoning in",
+          "hostCredits": "3",
+          "bguCredits": "2",
+          "type": "General Course",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "08/07/2025",
+          "approvedBy": "מאיר גולדברג"
+        }
+      ],
+      "listedAs": [
+        "Sciences Po Paris"
+      ]
+    },
+    {
       "id": "georgian-institute-of-public-affairs",
       "country": "Georgia",
       "name": "Georgian Institute of Public Affairs",
@@ -3111,6 +3151,301 @@ window.EXCHANGE_DATA = {
       ],
       "listedAs": [
         "Georg-August-University Göttingen"
+      ]
+    },
+    {
+      "id": "hamburg-university-of-technology",
+      "country": "Germany",
+      "name": "Hamburg University of Technology",
+      "courses": [
+        {
+          "id": "5479",
+          "department": "Computer Science",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "lv1098",
+          "title": "Computer networks and Internet Security",
+          "hostCredits": "6",
+          "bguCredits": "4",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "23/03/2025",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "169",
+          "department": "Computer Science",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "",
+          "title": "Computernetworks and Internet Security",
+          "hostCredits": "6",
+          "bguCredits": "3.5",
+          "type": "",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "04/11/2022",
+          "approvedBy": "ד\"ר מאיר גולדברג"
+        },
+        {
+          "id": "5480",
+          "department": "Computer Science",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "lv1650",
+          "title": "ethics and science",
+          "hostCredits": "2",
+          "bguCredits": "2",
+          "type": "General Course",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "23/03/2025",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "171",
+          "department": "Computer Science",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "",
+          "title": "Ethics for Engineers",
+          "hostCredits": "2",
+          "bguCredits": "1",
+          "type": "",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "04/11/2022",
+          "approvedBy": "ד\"ר מאיר גולדברג"
+        },
+        {
+          "id": "5477",
+          "department": "Computer Science",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "lv624",
+          "title": "functional programming",
+          "hostCredits": "6",
+          "bguCredits": "4",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "23/03/2025",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "5476",
+          "department": "Computer Science",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "lv1114",
+          "title": "Introduction to Information Security (VL",
+          "hostCredits": "6",
+          "bguCredits": "4",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "23/03/2025",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "175",
+          "department": "Computer Science",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "",
+          "title": "Software Engineering",
+          "hostCredits": "6",
+          "bguCredits": "3.5",
+          "type": "",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "04/11/2022",
+          "approvedBy": "ד\"ר מאיר גולדברג"
+        },
+        {
+          "id": "3773",
+          "department": "Computer science",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "lv1103",
+          "title": "Software Security",
+          "hostCredits": "6",
+          "bguCredits": "3",
+          "type": "",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "01/01/2025",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "176",
+          "department": "Computer Science",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "",
+          "title": "Startup Engineering",
+          "hostCredits": "2",
+          "bguCredits": "1",
+          "type": "",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "04/11/2022",
+          "approvedBy": "ד\"ר מאיר גולדברג"
+        },
+        {
+          "id": "7779",
+          "department": "Electrical & Computer Engineering",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "M1774",
+          "title": "Advanced Internet Computing",
+          "hostCredits": "6",
+          "bguCredits": "3",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Spring",
+          "approved": "22/07/2026",
+          "approvedBy": "גיל שלו"
+        },
+        {
+          "id": "5677",
+          "department": "Computer Science",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "lv805",
+          "title": "Embedded Systems",
+          "hostCredits": "6",
+          "bguCredits": "4",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Spring",
+          "approved": "30/06/2025",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "7777",
+          "department": "Electrical & Computer Engineering",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "M1842",
+          "title": "GPU Architectures and Programming",
+          "hostCredits": "6",
+          "bguCredits": "3",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Spring",
+          "approved": "22/07/2026",
+          "approvedBy": "גיל שלו"
+        },
+        {
+          "id": "5649",
+          "department": "Computer Science",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "146066",
+          "title": "Human Computer Interaction",
+          "hostCredits": "6",
+          "bguCredits": "4",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Spring",
+          "approved": "22/06/2025",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "7778",
+          "department": "Electrical & Computer Engineering",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "M0673",
+          "title": "Information Theory and Coding",
+          "hostCredits": "6",
+          "bguCredits": "3",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Spring",
+          "approved": "22/07/2026",
+          "approvedBy": "גיל שלו"
+        },
+        {
+          "id": "5651",
+          "department": "Computer Science",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "145833",
+          "title": "Introduction to machine learning",
+          "hostCredits": "6",
+          "bguCredits": "4",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Spring",
+          "approved": "22/06/2025",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "5679",
+          "department": "Computer Science",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "lv2432",
+          "title": "Machine Learning I",
+          "hostCredits": "6",
+          "bguCredits": "4",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Spring",
+          "approved": "30/06/2025",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "5652",
+          "department": "Computer Science",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "145865",
+          "title": "Optimization techniques",
+          "hostCredits": "6",
+          "bguCredits": "4",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Spring",
+          "approved": "22/06/2025",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "5680",
+          "department": "Computer Science",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "lv2169",
+          "title": "Programming Paradigms",
+          "hostCredits": "6",
+          "bguCredits": "4",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Spring",
+          "approved": "30/06/2025",
+          "approvedBy": "מאיר גולדברג"
+        },
+        {
+          "id": "5678",
+          "department": "Computer Science",
+          "listedAs": "Hamburg University of Technology",
+          "country": "Germany",
+          "code": "lv1789",
+          "title": "Software Development",
+          "hostCredits": "6",
+          "bguCredits": "4",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Spring",
+          "approved": "30/06/2025",
+          "approvedBy": "מאיר גולדברג"
+        }
+      ],
+      "listedAs": [
+        "Hamburg University of Technology"
       ]
     },
     {
@@ -8338,11 +8673,6 @@ window.EXCHANGE_DATA = {
       "count": 36
     },
     {
-      "name": "Hamburg University of Technology",
-      "country": "Germany",
-      "count": 29
-    },
-    {
       "name": "Curtin University",
       "country": "Australia",
       "count": 19
@@ -8420,11 +8750,6 @@ window.EXCHANGE_DATA = {
     {
       "name": "Carlos lll University of Madrid",
       "country": "Spain",
-      "count": 2
-    },
-    {
-      "name": "Sciences Po Paris",
-      "country": "France",
       "count": 2
     },
     {

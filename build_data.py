@@ -23,6 +23,7 @@ PARTNERS = [
     ("Canada", "Huron University"),
     ("Czech Republic", "Charles University Prague"),
     ("Czech Republic", "Masaryk University"),
+    ("France", "Sciences Po Paris"),
     ("Georgia", "Georgian Institute of Public Affairs"),
     ("Germany", "Catholic University of Eichstaett-Ingolstadt"),
     ("Germany", "Chemnitz University of Technology"),
@@ -32,6 +33,7 @@ PARTNERS = [
     ("Germany", "Friedrich Alexander Universitat Erlangen-Nurnberg"),
     ("Germany", "Friedrich-Schiller University Jena"),
     ("Germany", "Georg-August-University Göttingen"),
+    ("Germany", "Hamburg University of Technology"),
     ("Germany", "Leipzig University"),
     ("Germany", "Ludwig Maximilians University Munich (LMU)"),
     ("Germany", "Munich University of Applied Sciences"),
@@ -103,6 +105,8 @@ ALIASES = {
     "University of Connecticut": "University of Connecticut",
     "Universidad ORT Uruguay": "Universidad ORT Uruguay",
     "Huron University": "Huron University",
+    "Sciences Po Paris": "Sciences Po Paris",
+    "Hamburg University of Technology": "Hamburg University of Technology",
 }
 
 
@@ -382,9 +386,9 @@ def main():
     payload = {
         "generatedFrom": {
             "courses": "exchange-approved-courses.xlsx",
-            "universities": "STAStudiesAbroadSearchUniversity 20 November 2026",
+            "universities": "STAStudiesAbroadSearchUniversity 27 November 2026",
         },
-        "note": "Partner universities are the complete 20 November 2026 options list. A course is listed only when its host university is on that list. When the same course appears more than once at one university, including small differences in spelling, only the latest approval is kept.",
+        "note": "Partner universities are the complete 27 November 2026 options list. A course is listed only when its host university is on that list. When the same course appears more than once at one university, including small differences in spelling, only the latest approval is kept.",
         "universities": universities,
         "excluded": sorted(excluded.values(), key=lambda item: (-item["count"], item["name"].lower())),
     }

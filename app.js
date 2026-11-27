@@ -1,12 +1,20 @@
 const data = window.EXCHANGE_DATA;
 const STORE_KEY = "bgu-cs-exchange-v1";
 const CAUTIONS = {
-  "temple-university": "The options list puts Computer and Information Science under programs not allowed. That row is cut off at the end of the file.",
+  "temple-university": "The options list puts Computer and Information Science under programs not allowed.",
   "queen-s-university": "Computing and Information Science is listed as highly demanded, so registration is limited.",
   "university-of-groningen": "The options list limits this agreement to the Faculty of Arts.",
 };
+const TYPE_ORDER = ["Mandatory Course", "Elective Course", "General Course", ""];
+const TYPE_LABEL = {
+  "Mandatory Course": "Mandatory",
+  "Elective Course": "Elective",
+  "General Course": "General",
+  "": "Type not recorded",
+};
 
 const state = {
+  view: "browse",
   query: "",
   type: "",
   sort: "courses",
@@ -15,6 +23,7 @@ const state = {
   showHidden: false,
   ratings: {},
   hidden: new Set(),
+  picked: new Set(),
 };
 
 const els = {
@@ -22,24 +31,37 @@ const els = {
   search: document.getElementById("search"),
   sort: document.getElementById("sort"),
   type: document.getElementById("type"),
+  tools: document.getElementById("tools"),
   showEmpty: document.getElementById("show-empty"),
   showHidden: document.getElementById("show-hidden"),
   hiddenCount: document.getElementById("hidden-count"),
   tabs: document.getElementById("uni-tabs"),
   panel: document.getElementById("panel"),
+  browseView: document.getElementById("browse-view"),
+  selectionView: document.getElementById("selection-view"),
+  notes: document.getElementById("notes"),
+  pickCount: document.getElementById("pick-count"),
+  viewTabs: [...document.querySelectorAll("[data-view]")],
   note: document.getElementById("match-note"),
   excludedSummary: document.getElementById("excluded-summary"),
   excluded: document.getElementById("excluded"),
 };
+
+const courseIndex = new Map();
+for (const uni of data.universities) {
+  for (const course of uni.courses) courseIndex.set(course.id, { course, uni });
+}
 
 function loadStore() {
   try {
     const saved = JSON.parse(localStorage.getItem(STORE_KEY) || "{}");
     state.ratings = saved.ratings || {};
     state.hidden = new Set(saved.hidden || []);
+    state.picked = new Set(saved.picked || []);
   } catch {
     state.ratings = {};
     state.hidden = new Set();
+    state.picked = new Set();
   }
 }
 
@@ -47,6 +69,7 @@ function saveStore() {
   localStorage.setItem(STORE_KEY, JSON.stringify({
     ratings: state.ratings,
     hidden: [...state.hidden],
+    picked: [...state.picked],
   }));
 }
 
@@ -110,6 +133,57 @@ function sortUniversities(list) {
   return copy;
 }
 
+function pickedCountFor(uni) {
+  let count = 0;
+  for (const course of uni.courses) if (state.picked.has(course.id)) count += 1;
+  return count;
+}
+
+function pickedTotal() {
+  let count = 0;
+  for (const id of state.picked) if (courseIndex.has(id)) count += 1;
+  return count;
+}
+
+function pickedGroups() {
+  const groups = new Map();
+  for (const id of state.picked) {
+    const hit = courseIndex.get(id);
+    if (!hit) continue;
+    if (!groups.has(hit.uni.id)) groups.set(hit.uni.id, { uni: hit.uni, courses: [] });
+    groups.get(hit.uni.id).courses.push(hit.course);
+  }
+  const list = [...groups.values()];
+  for (const group of list) {
+    group.courses.sort((a, b) => a.title.localeCompare(b.title));
+  }
+  list.sort((a, b) => (state.ratings[b.uni.id] || 0) - (state.ratings[a.uni.id] || 0) || a.uni.name.localeCompare(b.uni.name));
+  return list;
+}
+
+function bguCreditValue(course) {
+  const text = String(course.bguCredits || "").trim();
+  if (!/^\d+(\.\d+)?$/.test(text)) return null;
+  const value = Number(text);
+  return value > 0 && value <= 20 ? value : null;
+}
+
+function sumCredits(courses) {
+  let total = 0;
+  let missing = 0;
+  for (const course of courses) {
+    const value = bguCreditValue(course);
+    if (value === null) missing += 1;
+    else total += value;
+  }
+  return { total: Math.round(total * 100) / 100, missing };
+}
+
+function creditText({ total, missing }) {
+  const label = `${total} BGU credit${total === 1 ? "" : "s"}`;
+  return missing ? `${label} (${missing} not recorded)` : label;
+}
+
 function starsHtml(id) {
   const rating = state.ratings[id] || 0;
   return `<div class="stars" role="group" aria-label="Rating">${[1, 2, 3, 4, 5].map((n) => `
@@ -117,7 +191,7 @@ function starsHtml(id) {
   </div>`;
 }
 
-function courseHtml(course) {
+function courseHtml(course, mode) {
   const typeClass = course.type === "Mandatory Course" ? "mandatory"
     : course.type === "General Course" ? "general"
     : course.type ? "" : "plain";
@@ -129,7 +203,15 @@ function courseHtml(course) {
   const meta = [course.department, course.semester, course.approved ? `approved ${course.approved}` : "", course.approvedBy]
     .filter(Boolean)
     .join(" · ");
-  return `<article class="course">
+  const picked = state.picked.has(course.id);
+  const control = mode === "picked"
+    ? `<button class="remove" type="button" data-pick="${esc(course.id)}" aria-label="Remove ${esc(course.title)} from my selection">Remove</button>`
+    : `<label class="pick" title="${picked ? "Remove from my selection" : "Add to my selection"}">
+        <input type="checkbox" data-pick="${esc(course.id)}"${picked ? " checked" : ""}>
+        <span class="sr">Select ${esc(course.title)}</span>
+      </label>`;
+  return `<article class="course${picked && mode !== "picked" ? " is-picked" : ""}${mode === "picked" ? " in-selection" : ""}">
+    ${control}
     <div class="course-code">${esc(course.code || "—")}</div>
     <div>
       <h3>${esc(course.title || "Untitled course")}</h3>
@@ -148,13 +230,14 @@ function universityHtml(uni) {
   const hidden = state.hidden.has(uni.id);
   const aliases = (uni.listedAs || []).filter((name) => name !== uni.name);
   const aliasLine = aliases.length ? `In the course file as ${aliases.join("; ")}` : "";
+  const pickedHere = pickedCountFor(uni);
   return `<section class="uni${hidden ? " is-hidden" : ""}" id="uni-${esc(uni.id)}">
     <div class="uni-head">
       <div>
         <p class="country">${esc(uni.country)}</p>
         <h2>${esc(uni.name)}</h2>
         ${aliasLine ? `<p class="aka">${esc(aliasLine)}</p>` : ""}
-        <p class="uni-count">${courses.length} approved computer science course${courses.length === 1 ? "" : "s"}${courses.length !== uni.courses.length ? ` shown of ${uni.courses.length}` : ""}</p>
+        <p class="uni-count">${courses.length} approved computer science course${courses.length === 1 ? "" : "s"}${courses.length !== uni.courses.length ? ` shown of ${uni.courses.length}` : ""}${pickedHere ? ` · <strong class="picked-note">${pickedHere} selected</strong>` : ""}</p>
         ${CAUTIONS[uni.id] ? `<p class="aka">${esc(CAUTIONS[uni.id])}</p>` : ""}
       </div>
       <div class="actions">
@@ -163,15 +246,61 @@ function universityHtml(uni) {
       </div>
     </div>
     <div class="courses">
-      ${courses.length ? courses.map(courseHtml).join("") : `<p class="empty">No approved computer science courses in the course file.</p>`}
+      ${courses.length ? courses.map((course) => courseHtml(course, "browse")).join("") : `<p class="empty">No approved computer science courses in the course file.</p>`}
     </div>
   </section>`;
+}
+
+function selectionHtml() {
+  const groups = pickedGroups();
+  const total = groups.reduce((sum, group) => sum + group.courses.length, 0);
+  if (!total) {
+    return `<div class="selection-empty">
+      <h2>No courses selected yet</h2>
+      <p>Tick the box next to a course while browsing and it will show up here, grouped by university.</p>
+      <button class="primary" type="button" data-view="browse">Browse courses</button>
+    </div>`;
+  }
+  const credits = sumCredits(groups.flatMap((group) => group.courses));
+  const head = `<div class="selection-head">
+    <div>
+      <h2>My selection</h2>
+      <p class="selection-sum">${total} course${total === 1 ? "" : "s"} at ${groups.length} universit${groups.length === 1 ? "y" : "ies"} · ${esc(creditText(credits))}</p>
+    </div>
+    <button class="clear" type="button" data-clear>Clear all</button>
+  </div>`;
+  const cards = groups.map(({ uni, courses }) => {
+    const sections = TYPE_ORDER.map((type) => {
+      const items = courses.filter((course) => (course.type || "") === type);
+      if (!items.length) return "";
+      return `<div class="type-group">
+        <h4 class="type-head">${esc(TYPE_LABEL[type])} <span>${items.length}</span></h4>
+        ${items.map((course) => courseHtml(course, "picked")).join("")}
+      </div>`;
+    }).join("");
+    return `<section class="uni">
+      <div class="uni-head">
+        <div>
+          <p class="country">${esc(uni.country)}</p>
+          <h2>${esc(uni.name)}</h2>
+          <p class="uni-count">${courses.length} course${courses.length === 1 ? "" : "s"} · ${esc(creditText(sumCredits(courses)))}</p>
+          ${CAUTIONS[uni.id] ? `<p class="aka">${esc(CAUTIONS[uni.id])}</p>` : ""}
+        </div>
+        <div class="actions">
+          ${starsHtml(uni.id)}
+          <button class="jump" type="button" data-open="${esc(uni.id)}">See all courses</button>
+        </div>
+      </div>
+      ${sections}
+    </section>`;
+  }).join("");
+  return head + cards;
 }
 
 function renderSummary() {
   const matched = data.universities.reduce((sum, uni) => sum + uni.courses.length, 0);
   const withCourses = data.universities.filter((uni) => uni.courses.length).length;
-  els.summary.textContent = `${matched} approved courses at ${withCourses} partner universities. ${data.universities.length - withCourses} other partners in the options list have no computer science courses in this file. Hide a university or rate it; that stays in this browser.`;
+  els.summary.textContent = `${matched} approved courses at ${withCourses} partner universities. ${data.universities.length - withCourses} other partners in the options list have no computer science courses in this file. Tick the courses you want to apply for and review them in My selection. Your picks, ratings and hidden universities stay in this browser.`;
   els.note.textContent = data.note + " Different spellings of the same school were kept together: TU Berlin with Technical University of Berlin, Politecnico di Torino with PoliTo, the three University of Seoul spellings, and Charles University Prague with its Czech name. University of Torino was left out because it is not Politecnico di Torino.";
   const excludedCount = data.excluded.reduce((sum, item) => sum + item.count, 0);
   els.excludedSummary.textContent = `${excludedCount} courses at ${data.excluded.length} universities were left out because those universities are not in the options file`;
@@ -181,7 +310,21 @@ function renderSummary() {
   els.hiddenCount.textContent = state.hidden.size ? `(${state.hidden.size})` : "";
 }
 
+function renderViews() {
+  const browsing = state.view === "browse";
+  els.browseView.hidden = !browsing;
+  els.tools.hidden = !browsing;
+  els.notes.hidden = !browsing;
+  els.selectionView.hidden = browsing;
+  for (const tab of els.viewTabs) {
+    if (tab.classList.contains("view-tab")) tab.setAttribute("aria-selected", String(tab.dataset.view === state.view));
+  }
+  els.pickCount.textContent = pickedTotal();
+  els.pickCount.classList.toggle("has-items", pickedTotal() > 0);
+}
+
 function render() {
+  const focused = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.pick : null;
   const sidebar = document.querySelector(".sidebar");
   const sidebarScroll = sidebar ? sidebar.scrollTop : 0;
   const universities = sortUniversities(listedUniversities());
@@ -198,9 +341,10 @@ function render() {
   for (const uni of universities) {
     const rating = state.ratings[uni.id] || 0;
     const shown = visibleCourses(uni).length;
+    const pickedHere = pickedCountFor(uni);
     tabs.push(`<button class="tab${state.hidden.has(uni.id) ? " is-hidden" : ""}" type="button" role="tab" data-select="${esc(uni.id)}" aria-selected="${state.selected === uni.id ? "true" : "false"}">
       <span class="tab-name">${esc(uni.name)}</span>
-      <span class="tab-meta">${esc(uni.country)}${rating ? ` · ${"★".repeat(rating)}` : ""}</span>
+      <span class="tab-meta">${esc(uni.country)}${rating ? ` · ${"★".repeat(rating)}` : ""}${pickedHere ? ` · ${pickedHere} picked` : ""}</span>
       <span class="tab-count">${shown}</span>
     </button>`);
   }
@@ -212,7 +356,28 @@ function render() {
     ? toShow.map(universityHtml).join("")
     : `<p class="empty">Nothing matches. Clear the search, or turn on hidden universities and partners with no courses.</p>`;
   if (sidebar) sidebar.scrollTop = sidebarScroll;
+
+  els.selectionView.innerHTML = selectionHtml();
+  renderViews();
   renderSummary();
+
+  if (focused) {
+    const again = document.querySelector(`input[data-pick="${CSS.escape(focused)}"]`);
+    if (again) again.focus({ preventScroll: true });
+  }
+}
+
+function setView(view) {
+  state.view = view;
+  render();
+  window.scrollTo({ top: 0 });
+}
+
+function togglePick(id) {
+  if (state.picked.has(id)) state.picked.delete(id);
+  else state.picked.add(id);
+  saveStore();
+  render();
 }
 
 function setRating(id, value) {
@@ -245,6 +410,40 @@ els.showHidden.addEventListener("change", () => {
 });
 
 document.body.addEventListener("click", (event) => {
+  const view = event.target.closest("[data-view]");
+  if (view) {
+    setView(view.dataset.view);
+    return;
+  }
+  const pick = event.target.closest("[data-pick]");
+  if (pick) {
+    event.preventDefault();
+    togglePick(pick.dataset.pick);
+    return;
+  }
+  if (event.target.closest("[data-clear]")) {
+    const count = pickedTotal();
+    if (count && window.confirm(`Remove all ${count} selected course${count === 1 ? "" : "s"}?`)) {
+      state.picked.clear();
+      saveStore();
+      render();
+    }
+    return;
+  }
+  const open = event.target.closest("[data-open]");
+  if (open) {
+    state.selected = open.dataset.open;
+    if (state.hidden.has(state.selected)) {
+      state.showHidden = true;
+      els.showHidden.checked = true;
+    }
+    state.query = "";
+    state.type = "";
+    els.search.value = "";
+    els.type.value = "";
+    setView("browse");
+    return;
+  }
   const select = event.target.closest("[data-select]");
   if (select) {
     state.selected = select.dataset.select;

@@ -13,7 +13,11 @@
       <h1>Approved exchange courses</h1>
       <p class="lede" id="summary"></p>
     </div>
-    <div class="top-tools">
+    <nav class="views" role="tablist" aria-label="Views">
+      <button class="view-tab" type="button" role="tab" data-view="browse" aria-selected="true">Browse courses</button>
+      <button class="view-tab" type="button" role="tab" data-view="selection" aria-selected="false">My selection <span class="badge" id="pick-count">0</span></button>
+    </nav>
+    <div class="top-tools" id="tools">
       <label class="search">
         <span class="sr">Search universities and courses</span>
         <input id="search" type="search" placeholder="Search a university, course, or code" autocomplete="off">
@@ -40,7 +44,9 @@
     </div>
   </header>
 
-  <div class="layout">
+  <section id="selection-view" class="selection" role="tabpanel" aria-label="My selection" hidden></section>
+
+  <div class="layout" id="browse-view">
     <aside class="sidebar">
       <div class="side-head">
         <h2>Universities</h2>
@@ -54,7 +60,7 @@
     <main id="panel" class="panel" role="tabpanel"></main>
   </div>
 
-  <section class="notes">
+  <section class="notes" id="notes">
     <h2>How this list was matched</h2>
     <p id="match-note"></p>
     <details>
