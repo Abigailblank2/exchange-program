@@ -71,6 +71,12 @@ PARTNERS = [
     ("Uruguay", "Universidad ORT Uruguay"),
 ]
 
+# Corrections from newer exports of the approved-courses table, keyed by course ID.
+# They are applied on top of the spreadsheet so the original file stays untouched.
+OVERRIDES = {
+    "7525": {"approved": "23/03/2026"},  # Regensburg OTH, Analog circuit technology
+}
+
 # Course-file spellings that are the same institution as a partner above.
 ALIASES = {
     "Universidad Torcuato Di Tella": "Universidad Torcuato Di Tella",
@@ -360,6 +366,7 @@ def main():
             "approved": cell(row[11]),
             "approvedBy": cell(row[12]),
         }
+        course.update(OVERRIDES.get(course["id"], {}))
         if canonical:
             bucket = by_name[canonical]
             bucket["courses"].append(course)

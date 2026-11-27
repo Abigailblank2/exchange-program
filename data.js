@@ -3924,7 +3924,7 @@ window.EXCHANGE_DATA = {
           "type": "Mandatory Course",
           "instead": "",
           "semester": "Fall",
-          "approved": "25/03/2026",
+          "approved": "23/03/2026",
           "approvedBy": "גיל שלו"
         },
         {
