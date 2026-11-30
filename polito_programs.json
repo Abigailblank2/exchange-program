@@ -1,0 +1,574 @@
+{
+  "6559": {
+    "code": "01URWYG",
+    "academicYear": "2026/27",
+    "polito_title": "Advanced Machine Learning",
+    "programmes": [
+      "MSc Ingegneria Informatica (Computer Engineering)"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Ingegneria Informatica - Torino",
+      "Master of science-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01URWYG&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "7372": {
+    "code": "01GYZWQ",
+    "academicYear": "2026/27",
+    "polito_title": "AI and Cybersecurity",
+    "programmes": [
+      "MSc Cybersecurity Engineering",
+      "MSc Cybersecurity",
+      "MSc Ingegneria Matematica"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino",
+      "Master of science-level of the Bologna process in Ingegneria Matematica - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01GYZWQ&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "7258": {
+    "code": "01URNLM",
+    "academicYear": "2026/27",
+    "polito_title": "Algorithms and data structures",
+    "programmes": [
+      "BSc Ingegneria Informatica (Computer Engineering)"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Informatica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Informatica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01URNLM&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "7328": {
+    "code": "02MZGXV",
+    "academicYear": "2026/27",
+    "polito_title": "Applied electronics",
+    "programmes": [
+      "BSc Ingegneria Elettronica",
+      "BSc Electronic And Communications Engineering (Ingegneria Elettronica E Delle Comunicazioni)",
+      "BSc Ingegneria Fisica"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Elettronica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Electronic And Communications Engineering (Ingegneria Elettronica E Delle Comunicazioni) - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Fisica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Electronic And Communications Engineering - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Elettronica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Fisica - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=02MZGXV&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "7915": {
+    "code": "04LSLLN",
+    "academicYear": "2026/27",
+    "polito_title": "Automatic control",
+    "programmes": [
+      "BSc Ingegneria Dell'Autoveicolo (Automotive Engineering)"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Dell'Autoveicolo - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Dell'Autoveicolo (Automotive Engineering) - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Dell'Autoveicolo - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=04LSLLN&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "6948": {
+    "code": "01DSHYG",
+    "academicYear": "2026/27",
+    "polito_title": "Big data processing and analytics",
+    "programmes": [
+      "MSc Ingegneria Informatica (Computer Engineering)",
+      "MSc Cybersecurity Engineering"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Ingegneria Informatica - Torino",
+      "Master of science-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01DSHYG&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "7462": {
+    "code": "01HFPYG",
+    "academicYear": "2026/27",
+    "polito_title": "Cloud Computing Technologies",
+    "programmes": [
+      "MSc Ingegneria Informatica (Computer Engineering)",
+      "MSc Cybersecurity Engineering"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Ingegneria Informatica - Torino",
+      "Master of science-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01HFPYG&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "7463": {
+    "code": "01OTWYG",
+    "academicYear": "2026/27",
+    "polito_title": "Computer network technologies and services",
+    "programmes": [
+      "MSc Ingegneria Informatica (Computer Engineering)"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Ingegneria Informatica - Torino",
+      "Master of science-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01OTWYG&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "7046": {
+    "code": "08KSIYE",
+    "academicYear": "2026/27",
+    "polito_title": "Computer networks",
+    "programmes": [
+      "BSc Ingegneria Informatica (Computer Engineering)",
+      "BSc Ingegneria Del Cinema E Dei Mezzi Di Comunicazione",
+      "BSc Ingegneria Del Cinema E Dei Media Digitali"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Informatica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Del Cinema E Dei Mezzi Di Comunicazione - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Del Cinema E Dei Media Digitali - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Informatica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=08KSIYE&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "239": {
+    "code": "02KRQOV",
+    "academicYear": "2026/27",
+    "polito_title": "Computer system security",
+    "programmes": [
+      "MSc Ingegneria Informatica (Computer Engineering)"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=02KRQOV&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "6562": {
+    "code": "01OUWYG",
+    "academicYear": "2026/27",
+    "polito_title": "Convex optimization and engineering applications",
+    "programmes": [
+      "MSc Mechatronic Engineering (Ingegneria Meccatronica)",
+      "MSc Ingegneria Elettronica (Electronic Engineering)",
+      "MSc Ingegneria Informatica (Computer Engineering)",
+      "MSc Cybersecurity Engineering"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Mechatronic Engineering - Torino",
+      "Master of science-level of the Bologna process in Ingegneria Elettronica (Electronic Engineering) - Torino",
+      "Master of science-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino",
+      "Master of science-level of the Bologna process in Mechatronic Engineering (Ingegneria Meccatronica) - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino",
+      "Master of science-level of the Bologna process in Ingegneria Elettronica - Torino",
+      "Master of science-level of the Bologna process in Ingegneria Informatica - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01OUWYG&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "6560": {
+    "code": "07LPYWQ",
+    "academicYear": "2026/27",
+    "polito_title": "Cryptography",
+    "programmes": [
+      "MSc Cybersecurity Engineering",
+      "MSc Cybersecurity"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=07LPYWQ&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "4327": {
+    "code": "01QZHMU",
+    "academicYear": "2026/27",
+    "polito_title": "Customer Relationship Management",
+    "programmes": [
+      "MSc Ingegneria Della Produzione Industriale E Dell'Innovazione Tecnologica"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Ingegneria Della Produzione Industriale E Dell'Innovazione Tecnologica - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01QZHMU&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "7369": {
+    "code": "01GZBWQ",
+    "academicYear": "2026/27",
+    "polito_title": "Cybersecurity laws and regulations",
+    "programmes": [
+      "MSc Cybersecurity Engineering",
+      "MSc Cybersecurity",
+      "MSc Ingegneria Informatica"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino",
+      "Master of science-level of the Bologna process in Ingegneria Informatica - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01GZBWQ&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "7370": {
+    "code": "01NXUWQ",
+    "academicYear": "2026/27",
+    "polito_title": "Data protection, Privacy and Anonymity",
+    "programmes": [
+      "MSc Cybersecurity Engineering",
+      "MSc Cybersecurity"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01NXUWQ&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "6947": {
+    "code": "01SQJYG",
+    "academicYear": "2026/27",
+    "polito_title": "Data Science and Database Technology",
+    "programmes": [
+      "MSc Ingegneria Informatica (Computer Engineering)"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Ingegneria Informatica - Torino",
+      "Master of science-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01SQJYG&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "5160": {
+    "code": "02MTKNX",
+    "academicYear": "2026/27",
+    "polito_title": "Electromagnetic fields",
+    "programmes": [
+      "BSc Ingegneria Elettronica"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Elettronica - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=02MTKNX&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "7253": {
+    "code": "05AGPNX",
+    "academicYear": "2026/27",
+    "polito_title": "Electromagnetic Fields and Waves",
+    "programmes": [
+      "BSc Ingegneria Elettronica"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Elettronica - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=05AGPNX&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "4592": {
+    "code": "04OIGLP",
+    "academicYear": "2026/27",
+    "polito_title": "Electronic Circuits",
+    "programmes": [
+      "BSc Electronic And Communications Engineering (Ingegneria Elettronica E Delle Comunicazioni)",
+      "BSc Ingegneria Elettronica"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Electronic And Communications Engineering - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Elettronica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Elettronica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Electronic And Communications Engineering (Ingegneria Elettronica E Delle Comunicazioni) - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=04OIGLP&p_a_acc=2027&p_lang=EN",
+    "titleMatch": false
+  },
+  "7043": {
+    "code": "04OIGWW",
+    "academicYear": "2026/27",
+    "polito_title": "Electronic Circuits",
+    "programmes": [
+      "BSc Electronic And Communications Engineering (Ingegneria Elettronica E Delle Comunicazioni)",
+      "BSc Ingegneria Elettronica"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Electronic And Communications Engineering - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Elettronica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Elettronica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Electronic And Communications Engineering (Ingegneria Elettronica E Delle Comunicazioni) - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=04OIGWW&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "4588": {
+    "code": "02LTHWW",
+    "academicYear": "2026/27",
+    "polito_title": "Electronic devices",
+    "programmes": [
+      "BSc Ingegneria Elettronica"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Elettronica - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=02LTHWW&p_a_acc=2027&p_lang=EN",
+    "note": "BGU's code 36113681 is not a current PoliTo code. Matched by title and credits (6): Electronic devices, 02LTHWW.",
+    "titleMatch": true
+  },
+  "4326": {
+    "code": "03PGYLU",
+    "academicYear": "2026/27",
+    "polito_title": "History of early modern architecture",
+    "programmes": [
+      "BSc Architettura (Architecture)"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Architettura - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Architettura (Architecture) - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Architettura - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Architettura (Architecture) - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=03PGYLU&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "4323": {
+    "code": "01QYWNL",
+    "academicYear": "2026/27",
+    "polito_title": "Human resource management",
+    "programmes": [
+      "BSc Ingegneria Della Produzione Industriale (Torino/Athlone)"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Della Produzione Industriale - Torino/Athlone"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01QYWNL&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "6558": {
+    "code": "01TYMWS",
+    "academicYear": "2026/27",
+    "polito_title": "Information systems security",
+    "programmes": [
+      "MSc Ingegneria Informatica (Computer Engineering)",
+      "MSc Data Science And Engineering"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Ingegneria Informatica - Torino",
+      "Master of science-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino",
+      "Master of science-level of the Bologna process in Data Science And Engineering - Torino",
+      "Master of science-level of the Bologna process in Data Science And Engineering - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01TYMWS&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "4328": {
+    "code": "09BNTNL",
+    "academicYear": "2026/27",
+    "polito_title": "Marketing in industries",
+    "programmes": [
+      "BSc Ingegneria Della Produzione Industriale (Torino/Athlone)"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Della Produzione Industriale - Torino/Athlone"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=09BNTNL&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "7371": {
+    "code": "01GYSWQ",
+    "academicYear": "2026/27",
+    "polito_title": "Hardware & Wireless Security",
+    "programmes": [
+      "MSc Cybersecurity Engineering",
+      "MSc Cybersecurity"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01GYSWQ&p_a_acc=2027&p_lang=EN",
+    "titleMatch": false
+  },
+  "4954": {
+    "code": "04JEYLM",
+    "academicYear": "2026/27",
+    "polito_title": "Object oriented programming",
+    "programmes": [
+      "BSc Ingegneria Informatica (Computer Engineering)"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Informatica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Informatica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=04JEYLM&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "242": {
+    "code": "01OUVOV",
+    "academicYear": "2026/27",
+    "polito_title": "Optimization methods and algorithms",
+    "programmes": [
+      "MSc Ingegneria Informatica (Computer Engineering)",
+      "MSc Cybersecurity",
+      "MSc Cybersecurity Engineering"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Ingegneria Informatica - Torino",
+      "Master of science-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01OUVOV&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "4324": {
+    "code": "05KXWJM",
+    "academicYear": "2026/27",
+    "polito_title": "Physics II",
+    "programmes": [
+      "BSc Ingegneria Meccanica (Mechanical Engineering)",
+      "BSc Ingegneria Dell'Autoveicolo (Automotive Engineering)",
+      "BSc Civil And Environmental Engineering"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Meccanica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Meccanica (Mechanical Engineering) - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Dell'Autoveicolo (Automotive Engineering) - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Dell'Autoveicolo - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Meccanica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Civil And Environmental Engineering - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Civil And Environmental Engineering - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Dell'Autoveicolo - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Dell'Autoveicolo (Automotive Engineering) - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Meccanica (Mechanical Engineering) - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=05KXWJM&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "4321": {
+    "code": "01QFYNL",
+    "academicYear": "2026/27",
+    "polito_title": "Quality management systems",
+    "programmes": [
+      "BSc Ingegneria Della Produzione Industriale (Torino/Barcellona)",
+      "BSc Ingegneria Meccanica (Mechanical Engineering)"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Della Produzione Industriale - Torino/Athlone",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Meccanica (Mechanical Engineering) - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Meccanica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Della Produzione Industriale - Torino/Barcellona",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Della Produzione Industriale - Torino/Nizza",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Della Produzione Industriale - Torino/Athlone",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Della Produzione Industriale - Torino/Barcellona",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Della Produzione Industriale - Torino/Nizza"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01QFYNL&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "7794": {
+    "code": "02OGGOA",
+    "academicYear": "2026/27",
+    "polito_title": "Signal analysis and processing",
+    "programmes": [
+      "BSc Ingegneria Informatica (Computer Engineering)",
+      "BSc Ingegneria Del Cinema E Dei Mezzi Di Comunicazione",
+      "BSc Ingegneria Del Cinema E Dei Media Digitali"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Informatica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Del Cinema E Dei Mezzi Di Comunicazione - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Del Cinema E Dei Media Digitali - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Informatica - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=02OGGOA&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "6857": {
+    "code": "01QVTWW",
+    "academicYear": "2026/27",
+    "polito_title": "Signals and systems",
+    "programmes": [
+      "BSc Electronic And Communications Engineering (Ingegneria Elettronica E Delle Comunicazioni)"
+    ],
+    "rawProgrammes": [
+      "1st degree and Bachelor-level of the Bologna process in Electronic And Communications Engineering (Ingegneria Elettronica E Delle Comunicazioni) - Torino",
+      "1st degree and Bachelor-level of the Bologna process in Electronic And Communications Engineering - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01QVTWW&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "6946": {
+    "code": "04GSPYG",
+    "academicYear": "2026/27",
+    "polito_title": "Software engineering",
+    "programmes": [
+      "MSc Data Science And Engineering",
+      "MSc Ingegneria Informatica (Computer Engineering)",
+      "MSc Cybersecurity",
+      "MSc Cybersecurity Engineering"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Data Science And Engineering - Torino",
+      "Master of science-level of the Bologna process in Ingegneria Informatica (Computer Engineering) - Torino",
+      "Master of science-level of the Bologna process in Data Science And Engineering - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino",
+      "Master of science-level of the Bologna process in Ingegneria Informatica - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=04GSPYG&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  },
+  "7368": {
+    "code": "01GYOWQ",
+    "academicYear": "2026/27",
+    "polito_title": "Web Applications",
+    "programmes": [
+      "MSc Cybersecurity Engineering",
+      "MSc Cybersecurity"
+    ],
+    "rawProgrammes": [
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity - Torino",
+      "Master of science-level of the Bologna process in Cybersecurity Engineering - Torino"
+    ],
+    "url": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01GYOWQ&p_a_acc=2027&p_lang=EN",
+    "titleMatch": true
+  }
+}

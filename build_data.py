@@ -4,6 +4,7 @@ import json
 import re
 import unicodedata
 from datetime import datetime, date
+from pathlib import Path
 from openpyxl import load_workbook
 
 XLSX = r"c:\Users\User\AppData\Local\Cursor\AgentStores\cursor_agent_stores\bc-95489668-3427-430a-938f-40fd53a66ccb\files\docs\exchange-approved-courses.xlsx"
@@ -70,6 +71,34 @@ PARTNERS = [
     ("United States", "University of Connecticut"),
     ("Uruguay", "Universidad ORT Uruguay"),
 ]
+
+POLITO_JSON = Path(__file__).with_name("polito_programs.json")
+
+
+def load_polito_programs():
+    """Degree programmes found on polito.it by fetch_polito_programs.py, keyed by course ID."""
+    if not POLITO_JSON.exists():
+        return {}
+    return json.loads(POLITO_JSON.read_text(encoding="utf-8"))
+
+
+def attach_programs(course, entry):
+    if not entry or not entry.get("code") or not entry.get("programmes"):
+        return
+    course["programs"] = entry["programmes"]
+    course["programsUrl"] = entry["url"]
+    course["programsYear"] = entry.get("academicYear", "")
+    notes = []
+    if entry.get("note"):
+        notes.append(entry["note"])
+    if entry.get("titleMatch") is False:
+        notes.append(
+            f"PoliTo's code {entry['code']} is \"{entry['polito_title']}\", not this course name. "
+            "Check the code with BGU before relying on this list."
+        )
+    if notes:
+        course["programsNote"] = " ".join(notes)
+
 
 # Corrections from newer exports of the approved-courses table, keyed by course ID.
 # They are applied on top of the spreadsheet so the original file stays untouched.
@@ -379,10 +408,17 @@ def main():
 
     semester_order = {"Fall": 0, "Spring": 1, "Other": 2}
     dropped_total = 0
+    polito = load_polito_programs()
     for uni in by_name.values():
         kept, dropped, _groups = keep_latest(uni["courses"])
         dropped_total += dropped
         uni["courses"] = kept
+        if uni["name"] == "Politecnico di Torino":
+            for course in uni["courses"]:
+                attach_programs(course, polito.get(course["id"]))
+            missing = [c["id"] for c in uni["courses"] if "programs" not in c]
+            if missing:
+                print("NO PROGRAMMES FOR Torino course ids (run fetch_polito_programs.py):", missing)
         uni["courses"].sort(key=lambda c: (semester_order.get(c["semester"], 9), c["title"].lower(), c["code"]))
         uni["listedAs"].sort()
 

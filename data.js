@@ -5463,7 +5463,12 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "12/01/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "programs": [
+            "MSc Ingegneria Informatica (Computer Engineering)"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01URWYG&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "7372",
@@ -5478,7 +5483,14 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "11/02/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "programs": [
+            "MSc Cybersecurity Engineering",
+            "MSc Cybersecurity",
+            "MSc Ingegneria Matematica"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01GYZWQ&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "7258",
@@ -5493,7 +5505,12 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "08/02/2026",
-          "approvedBy": "גיל שלו"
+          "approvedBy": "גיל שלו",
+          "programs": [
+            "BSc Ingegneria Informatica (Computer Engineering)"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01URNLM&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "7328",
@@ -5508,7 +5525,14 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "10/02/2026",
-          "approvedBy": "גיל שלו"
+          "approvedBy": "גיל שלו",
+          "programs": [
+            "BSc Ingegneria Elettronica",
+            "BSc Electronic And Communications Engineering (Ingegneria Elettronica E Delle Comunicazioni)",
+            "BSc Ingegneria Fisica"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=02MZGXV&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "7915",
@@ -5523,7 +5547,12 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "09/10/2026",
-          "approvedBy": "גיל שלו"
+          "approvedBy": "גיל שלו",
+          "programs": [
+            "BSc Ingegneria Dell'Autoveicolo (Automotive Engineering)"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=04LSLLN&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "6948",
@@ -5538,7 +5567,13 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "21/01/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "programs": [
+            "MSc Ingegneria Informatica (Computer Engineering)",
+            "MSc Cybersecurity Engineering"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01DSHYG&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "7462",
@@ -5553,7 +5588,13 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "16/02/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "programs": [
+            "MSc Ingegneria Informatica (Computer Engineering)",
+            "MSc Cybersecurity Engineering"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01HFPYG&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "7463",
@@ -5568,7 +5609,12 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "16/02/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "programs": [
+            "MSc Ingegneria Informatica (Computer Engineering)"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01OTWYG&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "7046",
@@ -5583,7 +5629,14 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "28/01/2026",
-          "approvedBy": "גיל שלו"
+          "approvedBy": "גיל שלו",
+          "programs": [
+            "BSc Ingegneria Informatica (Computer Engineering)",
+            "BSc Ingegneria Del Cinema E Dei Mezzi Di Comunicazione",
+            "BSc Ingegneria Del Cinema E Dei Media Digitali"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=08KSIYE&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "239",
@@ -5598,7 +5651,12 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "02/08/2020",
-          "approvedBy": "ד\"ר עדן כלמטץ"
+          "approvedBy": "ד\"ר עדן כלמטץ",
+          "programs": [
+            "MSc Ingegneria Informatica (Computer Engineering)"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=02KRQOV&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "6562",
@@ -5613,7 +5671,15 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "12/01/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "programs": [
+            "MSc Mechatronic Engineering (Ingegneria Meccatronica)",
+            "MSc Ingegneria Elettronica (Electronic Engineering)",
+            "MSc Ingegneria Informatica (Computer Engineering)",
+            "MSc Cybersecurity Engineering"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01OUWYG&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "6560",
@@ -5628,7 +5694,13 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "12/01/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "programs": [
+            "MSc Cybersecurity Engineering",
+            "MSc Cybersecurity"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=07LPYWQ&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "4327",
@@ -5643,7 +5715,12 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "18/01/2025",
-          "approvedBy": "אדיר אבן"
+          "approvedBy": "אדיר אבן",
+          "programs": [
+            "MSc Ingegneria Della Produzione Industriale E Dell'Innovazione Tecnologica"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01QZHMU&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "7369",
@@ -5658,7 +5735,14 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "11/02/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "programs": [
+            "MSc Cybersecurity Engineering",
+            "MSc Cybersecurity",
+            "MSc Ingegneria Informatica"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01GZBWQ&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "7370",
@@ -5673,7 +5757,13 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "11/02/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "programs": [
+            "MSc Cybersecurity Engineering",
+            "MSc Cybersecurity"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01NXUWQ&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "6947",
@@ -5688,7 +5778,12 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "21/01/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "programs": [
+            "MSc Ingegneria Informatica (Computer Engineering)"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01SQJYG&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "5160",
@@ -5703,7 +5798,12 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "03/02/2025",
-          "approvedBy": "גיל שלו"
+          "approvedBy": "גיל שלו",
+          "programs": [
+            "BSc Ingegneria Elettronica"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=02MTKNX&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "7253",
@@ -5718,7 +5818,12 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "08/02/2026",
-          "approvedBy": "גיל שלו"
+          "approvedBy": "גיל שלו",
+          "programs": [
+            "BSc Ingegneria Elettronica"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=05AGPNX&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "4592",
@@ -5733,7 +5838,14 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "22/01/2025",
-          "approvedBy": "גיל שלו"
+          "approvedBy": "גיל שלו",
+          "programs": [
+            "BSc Electronic And Communications Engineering (Ingegneria Elettronica E Delle Comunicazioni)",
+            "BSc Ingegneria Elettronica"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=04OIGLP&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27",
+          "programsNote": "PoliTo's code 04OIGLP is \"Electronic Circuits\", not this course name. Check the code with BGU before relying on this list."
         },
         {
           "id": "7043",
@@ -5748,7 +5860,13 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "27/01/2026",
-          "approvedBy": "גיל שלו"
+          "approvedBy": "גיל שלו",
+          "programs": [
+            "BSc Electronic And Communications Engineering (Ingegneria Elettronica E Delle Comunicazioni)",
+            "BSc Ingegneria Elettronica"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=04OIGWW&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "4588",
@@ -5763,7 +5881,13 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "22/01/2025",
-          "approvedBy": "גיל שלו"
+          "approvedBy": "גיל שלו",
+          "programs": [
+            "BSc Ingegneria Elettronica"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=02LTHWW&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27",
+          "programsNote": "BGU's code 36113681 is not a current PoliTo code. Matched by title and credits (6): Electronic devices, 02LTHWW."
         },
         {
           "id": "4326",
@@ -5778,7 +5902,12 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "13/01/2025",
-          "approvedBy": "אדיר אבן"
+          "approvedBy": "אדיר אבן",
+          "programs": [
+            "BSc Architettura (Architecture)"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=03PGYLU&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "4323",
@@ -5793,7 +5922,12 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "18/01/2025",
-          "approvedBy": "אדיר אבן"
+          "approvedBy": "אדיר אבן",
+          "programs": [
+            "BSc Ingegneria Della Produzione Industriale (Torino/Athlone)"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01QYWNL&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "6558",
@@ -5808,7 +5942,13 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "12/01/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "programs": [
+            "MSc Ingegneria Informatica (Computer Engineering)",
+            "MSc Data Science And Engineering"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01TYMWS&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "4328",
@@ -5823,7 +5963,12 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "13/01/2025",
-          "approvedBy": "אדיר אבן"
+          "approvedBy": "אדיר אבן",
+          "programs": [
+            "BSc Ingegneria Della Produzione Industriale (Torino/Athlone)"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=09BNTNL&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "7371",
@@ -5838,7 +5983,14 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "11/02/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "programs": [
+            "MSc Cybersecurity Engineering",
+            "MSc Cybersecurity"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01GYSWQ&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27",
+          "programsNote": "PoliTo's code 01GYSWQ is \"Hardware & Wireless Security\", not this course name. Check the code with BGU before relying on this list."
         },
         {
           "id": "4954",
@@ -5853,7 +6005,12 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "29/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "programs": [
+            "BSc Ingegneria Informatica (Computer Engineering)"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=04JEYLM&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "242",
@@ -5868,7 +6025,14 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "02/08/2020",
-          "approvedBy": "ד\"ר עדן כלמטץ"
+          "approvedBy": "ד\"ר עדן כלמטץ",
+          "programs": [
+            "MSc Ingegneria Informatica (Computer Engineering)",
+            "MSc Cybersecurity",
+            "MSc Cybersecurity Engineering"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01OUVOV&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "4324",
@@ -5883,7 +6047,14 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "13/01/2025",
-          "approvedBy": "אדיר אבן"
+          "approvedBy": "אדיר אבן",
+          "programs": [
+            "BSc Ingegneria Meccanica (Mechanical Engineering)",
+            "BSc Ingegneria Dell'Autoveicolo (Automotive Engineering)",
+            "BSc Civil And Environmental Engineering"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=05KXWJM&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "4321",
@@ -5898,7 +6069,13 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "13/01/2025",
-          "approvedBy": "אדיר אבן"
+          "approvedBy": "אדיר אבן",
+          "programs": [
+            "BSc Ingegneria Della Produzione Industriale (Torino/Barcellona)",
+            "BSc Ingegneria Meccanica (Mechanical Engineering)"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01QFYNL&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "7794",
@@ -5913,7 +6090,14 @@ window.EXCHANGE_DATA = {
           "instead": "מבוא לעיבוד אותות",
           "semester": "Fall",
           "approved": "09/08/2026",
-          "approvedBy": "גיל שלו"
+          "approvedBy": "גיל שלו",
+          "programs": [
+            "BSc Ingegneria Informatica (Computer Engineering)",
+            "BSc Ingegneria Del Cinema E Dei Mezzi Di Comunicazione",
+            "BSc Ingegneria Del Cinema E Dei Media Digitali"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=02OGGOA&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "6857",
@@ -5928,7 +6112,12 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "18/01/2026",
-          "approvedBy": "גיל שלו"
+          "approvedBy": "גיל שלו",
+          "programs": [
+            "BSc Electronic And Communications Engineering (Ingegneria Elettronica E Delle Comunicazioni)"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01QVTWW&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "6946",
@@ -5943,7 +6132,15 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "21/01/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "programs": [
+            "MSc Data Science And Engineering",
+            "MSc Ingegneria Informatica (Computer Engineering)",
+            "MSc Cybersecurity",
+            "MSc Cybersecurity Engineering"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=04GSPYG&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         },
         {
           "id": "7368",
@@ -5958,7 +6155,13 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "11/02/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "programs": [
+            "MSc Cybersecurity Engineering",
+            "MSc Cybersecurity"
+          ],
+          "programsUrl": "https://didattica.polito.it/pls/portal30/gap.pkg_guide.viewGap?p_cod_ins=01GYOWQ&p_a_acc=2027&p_lang=EN",
+          "programsYear": "2026/27"
         }
       ],
       "listedAs": [

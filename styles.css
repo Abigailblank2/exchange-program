@@ -312,6 +312,49 @@ h1 {
 
 .picked-note { color: var(--teal); }
 
+.programs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.programs-label {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.chip {
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #eef0f6;
+  color: #34405a;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.guide-link {
+  color: var(--teal);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.guide-link:hover { text-decoration: underline; }
+
+.programs-note {
+  margin: 6px 0 0;
+  padding: 6px 10px;
+  border-left: 3px solid var(--amber);
+  background: #fbf3e4;
+  color: #6b4a14;
+  font-size: 0.82rem;
+}
+
 .note {
   display: flex;
   align-items: center;

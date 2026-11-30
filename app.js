@@ -108,7 +108,7 @@ function courseMatches(course) {
   if (state.type && state.type !== "__none" && course.type !== state.type) return false;
   const query = state.query.trim().toLowerCase();
   if (!query) return true;
-  return [course.title, course.code, course.department, course.instead, course.type, course.semester, course.approvedBy, state.notes[course.id]]
+  return [course.title, course.code, course.department, course.instead, course.type, course.semester, course.approvedBy, state.notes[course.id], (course.programs || []).join(" ")]
     .join(" ")
     .toLowerCase()
     .includes(query);
@@ -211,6 +211,17 @@ function starsHtml(id) {
   </div>`;
 }
 
+function programsHtml(course) {
+  if (!course.programs || !course.programs.length) return "";
+  const chips = course.programs.map((name) => `<span class="chip">${esc(name)}</span>`).join("");
+  const link = course.programsUrl
+    ? `<a class="guide-link" href="${esc(course.programsUrl)}" target="_blank" rel="noopener noreferrer">PoliTo course page</a>`
+    : "";
+  const year = course.programsYear ? ` (${esc(course.programsYear)})` : "";
+  const note = course.programsNote ? `<p class="programs-note">${esc(course.programsNote)}</p>` : "";
+  return `<div class="programs"><span class="programs-label">Taught in${year}</span>${chips}${link}</div>${note}`;
+}
+
 function courseHtml(course, mode) {
   const typeClass = course.type === "Mandatory Course" ? "mandatory"
     : course.type === "General Course" ? "general"
@@ -237,6 +248,7 @@ function courseHtml(course, mode) {
       <h3>${esc(course.title || "Untitled course")}</h3>
       <p class="course-meta">${esc(meta)}</p>
       ${course.instead ? `<p class="instead">Replaces at BGU: ${esc(course.instead)}</p>` : ""}
+      ${programsHtml(course)}
       ${noteHtml(course)}
     </div>
     <div class="course-side">
