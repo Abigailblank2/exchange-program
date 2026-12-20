@@ -23,12 +23,14 @@ PARTNERS = [
     ("Canada", "Queen's University"),
     ("Canada", "Huron University"),
     ("Czech Republic", "Charles University Prague"),
+    ("Czech Republic", "Czech University of Life Sciences Prague"),  # added on request
     ("Czech Republic", "Masaryk University"),
     ("France", "Sciences Po Paris"),
     ("Georgia", "Georgian Institute of Public Affairs"),
     ("Germany", "Catholic University of Eichstaett-Ingolstadt"),
     ("Germany", "Chemnitz University of Technology"),
     ("Germany", "DHBW Mosbach"),
+    ("Germany", "Eberhard Karls University of Tübingen"),  # added on request
     ("Germany", "Europa-University Flensburg"),
     ("Germany", "Free University of Berlin"),
     ("Germany", "Friedrich Alexander Universitat Erlangen-Nurnberg"),
@@ -57,6 +59,7 @@ PARTNERS = [
     ("Italy", "Politecnico di Torino"),
     ("Italy", "Sapienza University of Rome"),
     ("Italy", "University of Genova"),
+    ("Italy", "University of Siena"),  # added on request
     ("Italy", "University of Trento"),
     ("Korea", "University of Seoul"),
     ("Lithuania", "Mykolas Romeris University"),
@@ -142,6 +145,14 @@ ALIASES = {
     "Huron University": "Huron University",
     "Sciences Po Paris": "Sciences Po Paris",
     "Hamburg University of Technology": "Hamburg University of Technology",
+    "Sienna University": "University of Siena",
+    "Siena University": "University of Siena",
+    "University of Siena": "University of Siena",
+    "Czech University of Life Sciences Prague": "Czech University of Life Sciences Prague",
+    "Czech University of Life Sciences": "Czech University of Life Sciences Prague",
+    "Eberhard Karls University of Tübingen": "Eberhard Karls University of Tübingen",
+    "University of Tübingen": "Eberhard Karls University of Tübingen",
+    "Tubingen University": "Eberhard Karls University of Tübingen",
 }
 
 
@@ -431,7 +442,7 @@ def main():
             "courses": "exchange-approved-courses.xlsx",
             "universities": "STAStudiesAbroadSearchUniversity 27 November 2026",
         },
-        "note": "Partner universities are the complete 27 November 2026 options list. A course is listed only when its host university is on that list. When the same course appears more than once at one university, including small differences in spelling, only the latest approval is kept.",
+        "note": "Partner universities are the 27 November 2026 options list, plus University of Siena, Czech University of Life Sciences Prague and Eberhard Karls University of Tübingen, which were added by request. A course is listed only when its host university is one of these. When the same course appears more than once at one university, including small differences in spelling, only the latest approval is kept.",
         "universities": universities,
         "excluded": sorted(excluded.values(), key=lambda item: (-item["count"], item["name"].lower())),
     }

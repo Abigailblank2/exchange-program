@@ -3,7 +3,7 @@ window.EXCHANGE_DATA = {
     "courses": "exchange-approved-courses.xlsx",
     "universities": "STAStudiesAbroadSearchUniversity 27 November 2026"
   },
-  "note": "Partner universities are the complete 27 November 2026 options list. A course is listed only when its host university is on that list. When the same course appears more than once at one university, including small differences in spelling, only the latest approval is kept.",
+  "note": "Partner universities are the 27 November 2026 options list, plus University of Siena, Czech University of Life Sciences Prague and Eberhard Karls University of Tübingen, which were added by request. A course is listed only when its host university is one of these. When the same course appears more than once at one university, including small differences in spelling, only the latest approval is kept.",
   "universities": [
     {
       "id": "universidad-torcuato-di-tella",
@@ -2783,6 +2783,13 @@ window.EXCHANGE_DATA = {
       ]
     },
     {
+      "id": "czech-university-of-life-sciences-prague",
+      "country": "Czech Republic",
+      "name": "Czech University of Life Sciences Prague",
+      "courses": [],
+      "listedAs": []
+    },
+    {
       "id": "masaryk-university",
       "country": "Czech Republic",
       "name": "Masaryk University",
@@ -2854,6 +2861,13 @@ window.EXCHANGE_DATA = {
       "id": "dhbw-mosbach",
       "country": "Germany",
       "name": "DHBW Mosbach",
+      "courses": [],
+      "listedAs": []
+    },
+    {
+      "id": "eberhard-karls-university-of-tubingen",
+      "country": "Germany",
+      "name": "Eberhard Karls University of Tübingen",
       "courses": [],
       "listedAs": []
     },
@@ -6835,6 +6849,76 @@ window.EXCHANGE_DATA = {
       ]
     },
     {
+      "id": "university-of-siena",
+      "country": "Italy",
+      "name": "University of Siena",
+      "courses": [
+        {
+          "id": "539",
+          "department": "Computer Science",
+          "listedAs": "Sienna University",
+          "country": "Italy",
+          "code": "338528",
+          "title": "DECISION ANALYSIS",
+          "hostCredits": "6",
+          "bguCredits": "3.5",
+          "type": "",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "03/07/2022",
+          "approvedBy": "ד\"ר מאיר גולדברג"
+        },
+        {
+          "id": "543",
+          "department": "Computer Science",
+          "listedAs": "Sienna University",
+          "country": "Italy",
+          "code": "338527",
+          "title": "HUMAN-CENTERED ROBOTICS",
+          "hostCredits": "6",
+          "bguCredits": "3.5",
+          "type": "",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "03/07/2022",
+          "approvedBy": "ד\"ר מאיר גולדברג"
+        },
+        {
+          "id": "538",
+          "department": "Computer Science",
+          "listedAs": "Sienna University",
+          "country": "Italy",
+          "code": "338511",
+          "title": "MACHINE LEARNING",
+          "hostCredits": "6",
+          "bguCredits": "3.5",
+          "type": "",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "03/07/2022",
+          "approvedBy": "ד\"ר מאיר גולדברג"
+        },
+        {
+          "id": "542",
+          "department": "Computer Science",
+          "listedAs": "Sienna University",
+          "country": "Italy",
+          "code": "-338526",
+          "title": "NEURAL NETWORKS",
+          "hostCredits": "6",
+          "bguCredits": "3.5",
+          "type": "",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "03/07/2022",
+          "approvedBy": "ד\"ר מאיר גולדברג"
+        }
+      ],
+      "listedAs": [
+        "Sienna University"
+      ]
+    },
+    {
       "id": "university-of-trento",
       "country": "Italy",
       "name": "University of Trento",
@@ -8929,11 +9013,6 @@ window.EXCHANGE_DATA = {
       "name": "Vilnius Gediminas Technical University (VILNIUS TECH)",
       "country": "Lithuania",
       "count": 5
-    },
-    {
-      "name": "Sienna University",
-      "country": "Italy",
-      "count": 4
     },
     {
       "name": "University College Dublin (UCD)",
