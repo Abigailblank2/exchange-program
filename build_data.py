@@ -103,6 +103,42 @@ def attach_programs(course, entry):
         course["programsNote"] = " ".join(notes)
 
 
+SAPIENZA_JSON = Path(__file__).with_name("sapienza_codes.json")
+
+
+def load_sapienza_codes():
+    """Current course codes found in Sapienza's catalogue by fetch_sapienza_codes.py, keyed by course ID."""
+    if not SAPIENZA_JSON.exists():
+        return {}
+    return json.loads(SAPIENZA_JSON.read_text(encoding="utf-8"))
+
+
+def attach_sapienza_code(course, entry):
+    """Replace an outdated Sapienza code with the current one, keeping the old one for reference."""
+    if not entry:
+        return
+    if not entry.get("found"):
+        course["codeNote"] = (
+            "This course is not in Sapienza's 2026/27 catalogue, so the code below is the one "
+            "from the approved list and may be outdated."
+        )
+        return
+    if re.match(r"^\d+\s*-\s*.*Catalogo", course["title"]):
+        course["title"] = entry["title"]  # the approved list holds a pasted catalogue page title
+    notes = []
+    if entry["code"] != course["code"]:
+        course["previousCode"] = course["code"]
+        course["code"] = entry["code"]
+    course["codeUrl"] = entry["url"]
+    course["codeProgramme"] = entry["programme"]
+    if entry.get("basis") == "title match only":
+        notes.append(
+            "Matched to the Sapienza catalogue by course title only; check it is the same course."
+        )
+    if notes:
+        course["codeNote"] = " ".join(notes)
+
+
 # Corrections from newer exports of the approved-courses table, keyed by course ID.
 # They are applied on top of the spreadsheet so the original file stays untouched.
 OVERRIDES = {
@@ -420,6 +456,7 @@ def main():
     semester_order = {"Fall": 0, "Spring": 1, "Other": 2}
     dropped_total = 0
     polito = load_polito_programs()
+    sapienza = load_sapienza_codes()
     for uni in by_name.values():
         kept, dropped, _groups = keep_latest(uni["courses"])
         dropped_total += dropped
@@ -430,6 +467,9 @@ def main():
             missing = [c["id"] for c in uni["courses"] if "programs" not in c]
             if missing:
                 print("NO PROGRAMMES FOR Torino course ids (run fetch_polito_programs.py):", missing)
+        if uni["name"] == "Sapienza University of Rome":
+            for course in uni["courses"]:
+                attach_sapienza_code(course, sapienza.get(course["id"]))
         uni["courses"].sort(key=lambda c: (semester_order.get(c["semester"], 9), c["title"].lower(), c["code"]))
         uni["listedAs"].sort()
 

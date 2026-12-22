@@ -1,0 +1,935 @@
+{
+ "4844": {
+  "siteCode": "10595525",
+  "found": true,
+  "code": "10626593",
+  "title": "Probability",
+  "ssd": "MATH-03/B",
+  "programme": "Applied Computer Science and Artificial Intelligence (BSc)",
+  "programmeId": 33502,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33502/study-plan",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "10595525",
+    "MAT/06",
+    "Applied Computer Science and Artificial Intelligence (BSc)"
+   ],
+   [
+    "10626593",
+    "MATH-03/B",
+    "Applied Computer Science and Artificial Intelligence (BSc)"
+   ]
+  ]
+ },
+ "4158": {
+  "siteCode": "1047613",
+  "found": true,
+  "code": "10630014",
+  "title": "ADVANCED ALGORITHMS",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/2/3a850bc2-3da2-4579-82bb-da17a2602af3/0bccc8a7-6f18-4d6f-bf0c-92e31f652aa4",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1047613",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10630014",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ]
+  ]
+ },
+ "7464": {
+  "siteCode": "10589621",
+  "found": true,
+  "code": "10626793",
+  "title": "Advanced Machine Learning",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/328ab5ea-a59b-4d4c-a11b-c79b0f594f3f",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "10589621",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10610175",
+    "ING-INF/05",
+    "Artificial Intelligence (MSc)"
+   ],
+   [
+    "10626793",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10627638",
+    "IINF-05/A",
+    "Artificial Intelligence (MSc)"
+   ]
+  ]
+ },
+ "4990": {
+  "siteCode": "1055053",
+  "found": true,
+  "code": "10629454",
+  "title": "Affective neuroscience across the lifespan",
+  "ssd": "PSIC-01/A",
+  "programme": "Cognitive neuroscience (MSc)",
+  "programmeId": 33574,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33574/attendance/lesson/7619a3cd-0bcd-4764-bcd3-b28f8b913f69/1/1/2d213dd8-f394-4a44-b0c2-6c5b0f6759d6/a085c05d-c1fe-42df-a01d-ab6350abbf32",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "10629454",
+    "PSIC-01/A",
+    "Cognitive neuroscience (MSc)"
+   ]
+  ]
+ },
+ "4096": {
+  "siteCode": "10600392",
+  "found": true,
+  "code": "10626622",
+  "title": "Artificial Intelligence",
+  "ssd": "IINF-05/A",
+  "programme": "Artificial Intelligence (MSc)",
+  "programmeId": 33513,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33513/attendance/lesson/855f8ee0-b28c-4d65-bc00-97275b2c0699/1/2/2937b93f-c31b-4eae-be42-eb4ff16db41c/9e52d494-a522-449b-8660-0f2208f984b4",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1022262",
+    "INF/01",
+    "Computer Science (BSc)"
+   ],
+   [
+    "10626438",
+    "INFO-01/A",
+    "Computer Science (BSc)"
+   ],
+   [
+    "10626622",
+    "IINF-05/A",
+    "Artificial Intelligence (MSc)"
+   ],
+   [
+    "10626622",
+    "IINF-05/A",
+    "Artificial Intelligence and Robotics (MSc)"
+   ],
+   [
+    "10626622",
+    "IINF-05/A",
+    "Engineering in Computer Science and Artificial Intelligence (MSc)"
+   ]
+  ]
+ },
+ "296": {
+  "siteCode": "10596281",
+  "found": true,
+  "code": "10628736",
+  "title": "Autonomous Networking",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/90a5646e-6673-4357-a350-cd5250f475d9",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "10596281",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10628736",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ]
+  ]
+ },
+ "4843": {
+  "siteCode": "1041764",
+  "found": true,
+  "code": "10627562",
+  "title": "BIG DATA COMPUTING",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/125e88e6-d962-4815-a941-65fa9b41580c",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1041764",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "1044406",
+    "ING-INF/05",
+    "Data Science (MSc)"
+   ],
+   [
+    "10627562",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10628568",
+    "IINF-05/A",
+    "Data Science (MSc)"
+   ]
+  ]
+ },
+ "4157": {
+  "siteCode": "1041792",
+  "found": true,
+  "code": "10626968",
+  "title": "BIOMETRIC SYSTEMS",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/7810f136-b894-47f5-a9b3-74f1edeaf8ee",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1041792",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10626968",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10626968",
+    "INFO-01/A",
+    "Cybersecurity (MSc)"
+   ]
+  ]
+ },
+ "4094": {
+  "siteCode": "10595536",
+  "found": true,
+  "code": "10632214",
+  "title": "BUSINESS AND COMPUTER SCIENCE",
+  "ssd": "ECON-07/A",
+  "programme": "Applied Computer Science and Artificial Intelligence (BSc)",
+  "programmeId": 33502,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33502/study-plan",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "10595536",
+    "SECS-P/07",
+    "Applied Computer Science and Artificial Intelligence (BSc)"
+   ],
+   [
+    "10632214",
+    "ECON-07/A",
+    "Applied Computer Science and Artificial Intelligence (BSc)"
+   ]
+  ]
+ },
+ "4836": {
+  "siteCode": "1047205",
+  "found": true,
+  "code": "10626985",
+  "title": "CLOUD COMPUTING",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/2/3a850bc2-3da2-4579-82bb-da17a2602af3/654f6a1c-91bd-404e-8487-47733f5e8628",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1047205",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10626985",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10626985",
+    "INFO-01/A",
+    "Data Science (MSc)"
+   ]
+  ]
+ },
+ "6603": {
+  "siteCode": "10592651",
+  "found": false,
+  "title": "Computational Systems Biology"
+ },
+ "7465": {
+  "siteCode": "1047617",
+  "found": true,
+  "code": "10630015",
+  "title": "COMPUTER NETWORK PERFORMANCE",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/c59fbff3-0d5c-475e-be42-22d56c3c2340",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1047617",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10630015",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ]
+  ]
+ },
+ "4401": {
+  "siteCode": "1047618",
+  "found": true,
+  "code": "10628017",
+  "title": "COMPUTER VISION",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/1ef3cbec-960f-442a-86a7-b0494764fac7",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1047618",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10628017",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10630066",
+    "IINF-05/A",
+    "Artificial Intelligence and Robotics (MSc)"
+   ],
+   [
+    "10630066",
+    "IINF-05/A",
+    "Engineering in Computer Science and Artificial Intelligence (MSc)"
+   ]
+  ]
+ },
+ "4152": {
+  "siteCode": "1047622",
+  "found": true,
+  "code": "10630016",
+  "title": "CRYPTOGRAPHY",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/576aa296-0d04-43f4-873a-5acdf2c08f3b",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1047622",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10630016",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10630016",
+    "INFO-01/A",
+    "Cybersecurity (MSc)"
+   ]
+  ]
+ },
+ "4396": {
+  "siteCode": "10595532",
+  "found": true,
+  "code": "10629655",
+  "title": "Cybersecurity",
+  "ssd": "INFO-01/A",
+  "programme": "Applied Computer Science and Artificial Intelligence (BSc)",
+  "programmeId": 33502,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33502/study-plan",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "10595532",
+    "INF/01",
+    "Applied Computer Science and Artificial Intelligence (BSc)"
+   ],
+   [
+    "10626380",
+    "IINF-05/A",
+    "Engineering in Computer Science and Artificial Intelligence (MSc)"
+   ],
+   [
+    "10628081",
+    "INFO-01/A",
+    "Computer Science (BSc)"
+   ],
+   [
+    "10629655",
+    "INFO-01/A",
+    "Applied Computer Science and Artificial Intelligence (BSc)"
+   ]
+  ]
+ },
+ "4394": {
+  "siteCode": "10595617",
+  "found": true,
+  "code": "10630245",
+  "title": "Data Management and Analysis",
+  "ssd": "INFO-01/A",
+  "programme": "Applied Computer Science and Artificial Intelligence (BSc)",
+  "programmeId": 33502,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33502/study-plan",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "10595617",
+    "INF/01",
+    "Applied Computer Science and Artificial Intelligence (BSc)"
+   ],
+   [
+    "10630245",
+    "INFO-01/A",
+    "Applied Computer Science and Artificial Intelligence (BSc)"
+   ]
+  ]
+ },
+ "4095": {
+  "siteCode": "10595531",
+  "found": true,
+  "code": "10627518",
+  "title": "Deep Learning",
+  "ssd": "INFO-01/A",
+  "programme": "Applied Computer Science and Artificial Intelligence (BSc)",
+  "programmeId": 33502,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33502/study-plan",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "10595531",
+    "INF/01",
+    "Applied Computer Science and Artificial Intelligence (BSc)"
+   ],
+   [
+    "10627518",
+    "INFO-01/A",
+    "Applied Computer Science and Artificial Intelligence (BSc)"
+   ]
+  ]
+ },
+ "4156": {
+  "siteCode": "10593236",
+  "found": true,
+  "code": "10626114",
+  "title": "Deep Learning and Applied Artificial Intelligence",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/2/3a850bc2-3da2-4579-82bb-da17a2602af3/28aca307-499a-4f36-952b-3b6070ff3eae",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "10593236",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10626114",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ]
+  ]
+ },
+ "4393": {
+  "siteCode": "1047624",
+  "found": true,
+  "code": "10628018",
+  "title": "DISTRIBUTED SYSTEMS",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/93717f6c-63b9-4a94-8692-070edcc52426",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1047624",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10626055",
+    "IINF-05/A",
+    "Cybersecurity (MSc)"
+   ],
+   [
+    "10628018",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ]
+  ]
+ },
+ "4399": {
+  "siteCode": "1047627",
+  "found": true,
+  "code": "10625773",
+  "title": "FOUNDATIONS OF DATA SCIENCE",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/8aafe13d-5961-40ec-9f23-5c581021a241",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1047627",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10625773",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ]
+  ]
+ },
+ "4398": {
+  "siteCode": "10595535",
+  "found": true,
+  "code": "10626810",
+  "title": "Human Computer Interaction",
+  "ssd": "INFO-01/A",
+  "programme": "Applied Computer Science and Artificial Intelligence (BSc)",
+  "programmeId": 33502,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33502/study-plan",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1022263",
+    "INF/01",
+    "Computer Science (BSc)"
+   ],
+   [
+    "10595535",
+    "INF/01",
+    "Applied Computer Science and Artificial Intelligence (BSc)"
+   ],
+   [
+    "10626810",
+    "INFO-01/A",
+    "Applied Computer Science and Artificial Intelligence (BSc)"
+   ],
+   [
+    "10629196",
+    "INFO-01/A",
+    "Computer Science (BSc)"
+   ]
+  ]
+ },
+ "4159": {
+  "siteCode": "1047634",
+  "found": true,
+  "code": "10628603",
+  "title": "INTERNET OF THINGS",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/2/3a850bc2-3da2-4579-82bb-da17a2602af3/01a2b026-f9f4-421b-a307-4420db4ba1d4",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1047634",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10627723",
+    "IINF-05/A",
+    "Artificial Intelligence (MSc)"
+   ],
+   [
+    "10628603",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10628603",
+    "INFO-01/A",
+    "Cybersecurity (MSc)"
+   ]
+  ]
+ },
+ "4845": {
+  "siteCode": "1022858",
+  "found": true,
+  "code": "10629336",
+  "title": "MACHINE LEARNING",
+  "ssd": "IINF-05/A",
+  "programme": "Artificial Intelligence and Robotics (MSc)",
+  "programmeId": 33514,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33514/attendance/lesson/9102bd78-72f6-4219-b55f-aebcb1101aaf/1/1/caf0602e-eec4-42b8-9211-10340c3ea04f",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1022858",
+    "ING-INF/05",
+    "Control Engineering (MSc)"
+   ],
+   [
+    "1047635",
+    "INF/01",
+    "Computer Science (BSc)"
+   ],
+   [
+    "10603317",
+    "INF/01",
+    "Mathematical Sciences for Artificial Intelligence (MSc)"
+   ],
+   [
+    "10627762",
+    "INFO-01/A",
+    "Mathematical Sciences for Artificial Intelligence (MSc)"
+   ],
+   [
+    "10629336",
+    "IINF-05/A",
+    "Artificial Intelligence and Robotics (MSc)"
+   ],
+   [
+    "10629336",
+    "IINF-05/A",
+    "Engineering in Computer Science and Artificial Intelligence (MSc)"
+   ],
+   [
+    "10629404",
+    "INFO-01/A",
+    "Computer Science (BSc)"
+   ]
+  ]
+ },
+ "4397": {
+  "siteCode": "1038141",
+  "found": true,
+  "code": "10625481",
+  "title": "NATURAL LANGUAGE PROCESSING",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/2/3a850bc2-3da2-4579-82bb-da17a2602af3/8d1295cb-fb1c-40e9-a1b0-3a95cd05d22a",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1038141",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10625377",
+    "IINF-05/A",
+    "Artificial Intelligence (MSc)"
+   ],
+   [
+    "10625481",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ]
+  ]
+ },
+ "4154": {
+  "siteCode": "1047640",
+  "found": true,
+  "code": "10628280",
+  "title": "NETWORK ALGORITHMS",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/d0254949-e531-4d7f-a757-b4d0ce270c7e",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1047640",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10628280",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ]
+  ]
+ },
+ "4993": {
+  "siteCode": "1022870",
+  "found": true,
+  "code": "10628488",
+  "title": "NEURAL NETWORKS",
+  "ssd": "IIET-01/A",
+  "programme": "Artificial Intelligence and Robotics (MSc)",
+  "programmeId": 33514,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33514/study-plan",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1022870",
+    "ING-IND/31",
+    "Artificial Intelligence and Robotics (MSc)"
+   ],
+   [
+    "1022870",
+    "ING-IND/31",
+    "Engineering in Computer Science and Artificial Intelligence (MSc)"
+   ],
+   [
+    "10628488",
+    "IIET-01/A",
+    "Artificial Intelligence and Robotics (MSc)"
+   ],
+   [
+    "10628488",
+    "IIET-01/A",
+    "Engineering in Computer Science and Artificial Intelligence (MSc)"
+   ]
+  ]
+ },
+ "4992": {
+  "siteCode": "10592834",
+  "found": true,
+  "code": "10629546",
+  "title": "Neuroengineering",
+  "ssd": "IBIO-01/A",
+  "programme": "Control Engineering (MSc)",
+  "programmeId": 33509,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33509/attendance/lesson/d2cfa47b-51ed-4e7d-b7c7-6c6071003340/1/1/bd5aa945-17d7-4e79-b5de-4be0121b0c9b/172665a0-efac-4c90-b30f-2ec2b3bd878b",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "10629546",
+    "IBIO-01/A",
+    "Artificial Intelligence and Robotics (MSc)"
+   ],
+   [
+    "10629546",
+    "IBIO-01/A",
+    "Control Engineering (MSc)"
+   ]
+  ]
+ },
+ "4400": {
+  "siteCode": "10595533",
+  "found": true,
+  "code": "10627914",
+  "title": "Optimization",
+  "ssd": "INFO-01/A",
+  "programme": "Applied Computer Science and Artificial Intelligence (BSc)",
+  "programmeId": 33502,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33502/study-plan",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1017662",
+    "MAT/09",
+    "Mathematical Sciences for Artificial Intelligence (MSc)"
+   ],
+   [
+    "10595533",
+    "INF/01",
+    "Applied Computer Science and Artificial Intelligence (BSc)"
+   ],
+   [
+    "10627914",
+    "INFO-01/A",
+    "Applied Computer Science and Artificial Intelligence (BSc)"
+   ],
+   [
+    "10627914",
+    "INFO-01/A",
+    "Computer Science (BSc)"
+   ],
+   [
+    "10629178",
+    "MATH-06/A",
+    "Mathematical Sciences for Artificial Intelligence (MSc)"
+   ]
+  ]
+ },
+ "4991": {
+  "siteCode": "10612221",
+  "found": true,
+  "code": "10632750",
+  "title": "Organizational Neuroscience",
+  "ssd": "PSIC-01/B",
+  "programme": "Personnel, Work and Organizational Psychology (MSc)",
+  "programmeId": 33579,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33579/attendance/lesson/f0a28e16-af33-47b2-95c8-ec63260d52b6/1/1/83739ffb-a359-437a-b2f6-71ade622e97b/61ebbbf7-a7f3-4e99-bc3e-913149c528f2",
+  "basis": "title match only",
+  "note": "",
+  "all": [
+   [
+    "10632750",
+    "PSIC-01/B",
+    "Personnel, Work and Organizational Psychology (MSc)"
+   ]
+  ]
+ },
+ "4155": {
+  "siteCode": "10589555",
+  "found": true,
+  "code": "10625908",
+  "title": "Practical Network Defense",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/2/3a850bc2-3da2-4579-82bb-da17a2602af3/531ce7b5-34f7-4932-90cf-fa01cd8ab66d",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "10589555",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10625908",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10625908",
+    "INFO-01/A",
+    "Cybersecurity (MSc)"
+   ]
+  ]
+ },
+ "4099": {
+  "siteCode": "1023235",
+  "found": true,
+  "code": "10627953",
+  "title": "Robotics I",
+  "ssd": "IINF-04/A",
+  "programme": "Artificial Intelligence (MSc)",
+  "programmeId": 33513,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33513/study-plan",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1023235",
+    "ING-INF/04",
+    "Artificial Intelligence (MSc)"
+   ],
+   [
+    "1023235",
+    "ING-INF/04",
+    "Engineering in Computer Science and Artificial Intelligence (MSc)"
+   ],
+   [
+    "10627953",
+    "IINF-04/A",
+    "Artificial Intelligence (MSc)"
+   ],
+   [
+    "10627953",
+    "IINF-04/A",
+    "Engineering in Computer Science and Artificial Intelligence (MSc)"
+   ]
+  ]
+ },
+ "4153": {
+  "siteCode": "1047642",
+  "found": true,
+  "code": "10626358",
+  "title": "SECURITY IN SOFTWARE APPLICATIONS",
+  "ssd": "INFO-01/A",
+  "programme": "Computer Science (MSc)",
+  "programmeId": 33508,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/78f52619-e4b4-4308-8516-cba8ccbba7e8",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "1047642",
+    "INF/01",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10626358",
+    "INFO-01/A",
+    "Computer Science (MSc)"
+   ],
+   [
+    "10626358",
+    "INFO-01/A",
+    "Cybersecurity (MSc)"
+   ]
+  ]
+ },
+ "4395": {
+  "siteCode": "10595534",
+  "found": true,
+  "code": "10627738",
+  "title": "Web and Software Architecture",
+  "ssd": "INFO-01/A",
+  "programme": "Applied Computer Science and Artificial Intelligence (BSc)",
+  "programmeId": 33502,
+  "url": "https://corsidilaurea.uniroma1.it/en/course/33502/study-plan",
+  "basis": "same programme as the old code",
+  "note": "",
+  "all": [
+   [
+    "10595534",
+    "INF/01",
+    "Applied Computer Science and Artificial Intelligence (BSc)"
+   ],
+   [
+    "10627738",
+    "INFO-01/A",
+    "Applied Computer Science and Artificial Intelligence (BSc)"
+   ]
+  ]
+ }
+}

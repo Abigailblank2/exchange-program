@@ -6189,26 +6189,11 @@ window.EXCHANGE_DATA = {
       "name": "Sapienza University of Rome",
       "courses": [
         {
-          "id": "4844",
-          "department": "Computer Science",
-          "listedAs": "Sapienza University of Rome",
-          "country": "Italy",
-          "code": "10595525",
-          "title": "10595525 - Probability _ Catalogo dei Corsi di stu",
-          "hostCredits": "6",
-          "bguCredits": "4",
-          "type": "Elective Course",
-          "instead": "",
-          "semester": "Fall",
-          "approved": "28/01/2025",
-          "approvedBy": "מאיר גולדברג"
-        },
-        {
           "id": "4158",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1047613",
+          "code": "10630014",
           "title": "ADVANCED ALGORITHMS",
           "hostCredits": "6",
           "bguCredits": "",
@@ -6216,14 +6201,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "15/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "1047613",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/2/3a850bc2-3da2-4579-82bb-da17a2602af3/0bccc8a7-6f18-4d6f-bf0c-92e31f652aa4",
+          "codeProgramme": "Computer Science (MSc)"
         },
         {
           "id": "7464",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "10589621",
+          "code": "10626793",
           "title": "Advanced Machine Learning",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6231,14 +6219,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "16/02/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "10589621",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/328ab5ea-a59b-4d4c-a11b-c79b0f594f3f",
+          "codeProgramme": "Computer Science (MSc)"
         },
         {
           "id": "4990",
           "department": "cognitive and brain sciences, computer sciences",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1055053",
+          "code": "10629454",
           "title": "Affective neuroscience across the lifespan",
           "hostCredits": "6",
           "bguCredits": "2",
@@ -6246,14 +6237,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "30/01/2025",
-          "approvedBy": "דניאל גיטלר"
+          "approvedBy": "דניאל גיטלר",
+          "previousCode": "1055053",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33574/attendance/lesson/7619a3cd-0bcd-4764-bcd3-b28f8b913f69/1/1/2d213dd8-f394-4a44-b0c2-6c5b0f6759d6/a085c05d-c1fe-42df-a01d-ab6350abbf32",
+          "codeProgramme": "Cognitive neuroscience (MSc)"
         },
         {
           "id": "4096",
           "department": "Applied Computer Science and Artificial Intelligence , Cybersecurity",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "10600392",
+          "code": "10626622",
           "title": "Artificial Intelligence",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6261,14 +6255,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "14/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "10600392",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33513/attendance/lesson/855f8ee0-b28c-4d65-bc00-97275b2c0699/1/2/2937b93f-c31b-4eae-be42-eb4ff16db41c/9e52d494-a522-449b-8660-0f2208f984b4",
+          "codeProgramme": "Artificial Intelligence (MSc)"
         },
         {
           "id": "296",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "10596281",
+          "code": "10628736",
           "title": "Autonomous networking",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6276,14 +6273,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "03/12/2024",
-          "approvedBy": "ד\"ר מאיר גולדברג"
+          "approvedBy": "ד\"ר מאיר גולדברג",
+          "previousCode": "10596281",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/90a5646e-6673-4357-a350-cd5250f475d9",
+          "codeProgramme": "Computer Science (MSc)"
         },
         {
           "id": "4843",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1041764",
+          "code": "10627562",
           "title": "Big data computing",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6291,14 +6291,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "28/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "1041764",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/125e88e6-d962-4815-a941-65fa9b41580c",
+          "codeProgramme": "Computer Science (MSc)"
         },
         {
           "id": "4157",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1041792",
+          "code": "10626968",
           "title": "BIOMETRIC SYSTEMS",
           "hostCredits": "6",
           "bguCredits": "",
@@ -6306,14 +6309,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "15/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "1041792",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/7810f136-b894-47f5-a9b3-74f1edeaf8ee",
+          "codeProgramme": "Computer Science (MSc)"
         },
         {
           "id": "4094",
           "department": "Applied Computer Science and Artificial Intelligence , Cybersecurity",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "10595536",
+          "code": "10632214",
           "title": "Business and Computer Science",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6321,14 +6327,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "14/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "10595536",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33502/study-plan",
+          "codeProgramme": "Applied Computer Science and Artificial Intelligence (BSc)"
         },
         {
           "id": "4836",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1047205",
+          "code": "10626985",
           "title": "CLOUD COMPUTING",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6336,7 +6345,10 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "28/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "1047205",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/2/3a850bc2-3da2-4579-82bb-da17a2602af3/654f6a1c-91bd-404e-8487-47733f5e8628",
+          "codeProgramme": "Computer Science (MSc)"
         },
         {
           "id": "6603",
@@ -6351,14 +6363,15 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "12/01/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "codeNote": "This course is not in Sapienza's 2026/27 catalogue, so the code below is the one from the approved list and may be outdated."
         },
         {
           "id": "7465",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1047617",
+          "code": "10630015",
           "title": "Computer Network Performance",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6366,14 +6379,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "16/02/2026",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "1047617",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/c59fbff3-0d5c-475e-be42-22d56c3c2340",
+          "codeProgramme": "Computer Science (MSc)"
         },
         {
           "id": "4401",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1047618",
+          "code": "10628017",
           "title": "COMPUTER VISION",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6381,14 +6397,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "20/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "1047618",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/1ef3cbec-960f-442a-86a7-b0494764fac7",
+          "codeProgramme": "Computer Science (MSc)"
         },
         {
           "id": "4152",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1047622",
+          "code": "10630016",
           "title": "CRYPTOGRAPHY",
           "hostCredits": "6",
           "bguCredits": "",
@@ -6396,14 +6415,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "15/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "1047622",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/576aa296-0d04-43f4-873a-5acdf2c08f3b",
+          "codeProgramme": "Computer Science (MSc)"
         },
         {
           "id": "4396",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "10595532",
+          "code": "10629655",
           "title": "Cybersecurity",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6411,14 +6433,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "20/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "10595532",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33502/study-plan",
+          "codeProgramme": "Applied Computer Science and Artificial Intelligence (BSc)"
         },
         {
           "id": "4394",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "10595617",
+          "code": "10630245",
           "title": "Data Management and Analysis",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6426,14 +6451,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "20/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "10595617",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33502/study-plan",
+          "codeProgramme": "Applied Computer Science and Artificial Intelligence (BSc)"
         },
         {
           "id": "4095",
           "department": "Applied Computer Science and Artificial Intelligence , Cybersecurity",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "10595531",
+          "code": "10627518",
           "title": "Deep Learning",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6441,14 +6469,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "14/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "10595531",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33502/study-plan",
+          "codeProgramme": "Applied Computer Science and Artificial Intelligence (BSc)"
         },
         {
           "id": "4156",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "10593236",
+          "code": "10626114",
           "title": "Deep Learning and Applied Artificial Intelligence",
           "hostCredits": "6",
           "bguCredits": "",
@@ -6456,14 +6487,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "15/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "10593236",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/2/3a850bc2-3da2-4579-82bb-da17a2602af3/28aca307-499a-4f36-952b-3b6070ff3eae",
+          "codeProgramme": "Computer Science (MSc)"
         },
         {
           "id": "4393",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1047624",
+          "code": "10628018",
           "title": "DISTRIBUTED SYSTEMS",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6471,14 +6505,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "20/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "1047624",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/93717f6c-63b9-4a94-8692-070edcc52426",
+          "codeProgramme": "Computer Science (MSc)"
         },
         {
           "id": "4399",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1047627",
+          "code": "10625773",
           "title": "FOUNDATIONS OF DATA SCIENCE",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6486,14 +6523,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "20/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "1047627",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/8aafe13d-5961-40ec-9f23-5c581021a241",
+          "codeProgramme": "Computer Science (MSc)"
         },
         {
           "id": "4398",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "10595535",
+          "code": "10626810",
           "title": "HUMAN COMPUTER INTERACTION",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6501,14 +6541,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "20/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "10595535",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33502/study-plan",
+          "codeProgramme": "Applied Computer Science and Artificial Intelligence (BSc)"
         },
         {
           "id": "4159",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1047634",
+          "code": "10628603",
           "title": "INTERNET OF THINGS",
           "hostCredits": "6",
           "bguCredits": "",
@@ -6516,14 +6559,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "15/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "1047634",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/2/3a850bc2-3da2-4579-82bb-da17a2602af3/01a2b026-f9f4-421b-a307-4420db4ba1d4",
+          "codeProgramme": "Computer Science (MSc)"
         },
         {
           "id": "4845",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1022858",
+          "code": "10629336",
           "title": "MACHINE LEARNING",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6531,14 +6577,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "28/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "1022858",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33514/attendance/lesson/9102bd78-72f6-4219-b55f-aebcb1101aaf/1/1/caf0602e-eec4-42b8-9211-10340c3ea04f",
+          "codeProgramme": "Artificial Intelligence and Robotics (MSc)"
         },
         {
           "id": "4397",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1038141",
+          "code": "10625481",
           "title": "NATURAL LANGUAGE PROCESSING",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6546,14 +6595,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "20/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "1038141",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/2/3a850bc2-3da2-4579-82bb-da17a2602af3/8d1295cb-fb1c-40e9-a1b0-3a95cd05d22a",
+          "codeProgramme": "Computer Science (MSc)"
         },
         {
           "id": "4154",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1047640",
+          "code": "10628280",
           "title": "NETWORK ALGORITHMS",
           "hostCredits": "6",
           "bguCredits": "",
@@ -6561,14 +6613,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "15/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "1047640",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/d0254949-e531-4d7f-a757-b4d0ce270c7e",
+          "codeProgramme": "Computer Science (MSc)"
         },
         {
           "id": "4993",
           "department": "cognitive and brain sciences, computer sciences",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1022870",
+          "code": "10628488",
           "title": "NEURAL NETWORKS",
           "hostCredits": "6",
           "bguCredits": "2",
@@ -6576,14 +6631,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "30/01/2025",
-          "approvedBy": "דניאל גיטלר"
+          "approvedBy": "דניאל גיטלר",
+          "previousCode": "1022870",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33514/study-plan",
+          "codeProgramme": "Artificial Intelligence and Robotics (MSc)"
         },
         {
           "id": "4992",
           "department": "cognitive and brain sciences, computer sciences",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "10592834",
+          "code": "10629546",
           "title": "Neuroengineering",
           "hostCredits": "6",
           "bguCredits": "2",
@@ -6591,14 +6649,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "30/01/2025",
-          "approvedBy": "דניאל גיטלר"
+          "approvedBy": "דניאל גיטלר",
+          "previousCode": "10592834",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33509/attendance/lesson/d2cfa47b-51ed-4e7d-b7c7-6c6071003340/1/1/bd5aa945-17d7-4e79-b5de-4be0121b0c9b/172665a0-efac-4c90-b30f-2ec2b3bd878b",
+          "codeProgramme": "Control Engineering (MSc)"
         },
         {
           "id": "4400",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "10595533",
+          "code": "10627914",
           "title": "OPTIMIZATION",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6606,14 +6667,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "20/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "10595533",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33502/study-plan",
+          "codeProgramme": "Applied Computer Science and Artificial Intelligence (BSc)"
         },
         {
           "id": "4991",
           "department": "cognitive and brain sciences, computer sciences",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "10612221",
+          "code": "10632750",
           "title": "ORGANIZATIONAL NEUROSCIENCE",
           "hostCredits": "6",
           "bguCredits": "2",
@@ -6621,14 +6685,18 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "30/01/2025",
-          "approvedBy": "דניאל גיטלר"
+          "approvedBy": "דניאל גיטלר",
+          "previousCode": "10612221",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33579/attendance/lesson/f0a28e16-af33-47b2-95c8-ec63260d52b6/1/1/83739ffb-a359-437a-b2f6-71ade622e97b/61ebbbf7-a7f3-4e99-bc3e-913149c528f2",
+          "codeProgramme": "Personnel, Work and Organizational Psychology (MSc)",
+          "codeNote": "Matched to the Sapienza catalogue by course title only; check it is the same course."
         },
         {
           "id": "4155",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "10589555",
+          "code": "10625908",
           "title": "Practical Network Defense",
           "hostCredits": "6",
           "bguCredits": "",
@@ -6636,14 +6704,35 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "15/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "10589555",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/2/3a850bc2-3da2-4579-82bb-da17a2602af3/531ce7b5-34f7-4932-90cf-fa01cd8ab66d",
+          "codeProgramme": "Computer Science (MSc)"
+        },
+        {
+          "id": "4844",
+          "department": "Computer Science",
+          "listedAs": "Sapienza University of Rome",
+          "country": "Italy",
+          "code": "10626593",
+          "title": "Probability",
+          "hostCredits": "6",
+          "bguCredits": "4",
+          "type": "Elective Course",
+          "instead": "",
+          "semester": "Fall",
+          "approved": "28/01/2025",
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "10595525",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33502/study-plan",
+          "codeProgramme": "Applied Computer Science and Artificial Intelligence (BSc)"
         },
         {
           "id": "4099",
           "department": "Applied Computer Science and Artificial Intelligence , Cybersecurity",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1023235",
+          "code": "10627953",
           "title": "Robotics I",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6651,14 +6740,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "14/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "1023235",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33513/study-plan",
+          "codeProgramme": "Artificial Intelligence (MSc)"
         },
         {
           "id": "4153",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "1047642",
+          "code": "10626358",
           "title": "SECURITY IN SOFTWARE APPLICATIONS",
           "hostCredits": "6",
           "bguCredits": "",
@@ -6666,14 +6758,17 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "15/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "1047642",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33508/attendance/lesson/abd0a8c4-1fd3-41d6-a651-b9333e36b8b4/1/1/658bcd6d-8424-4d46-98f1-e0c390850ca3/78f52619-e4b4-4308-8516-cba8ccbba7e8",
+          "codeProgramme": "Computer Science (MSc)"
         },
         {
           "id": "4395",
           "department": "Computer Science",
           "listedAs": "Sapienza University of Rome",
           "country": "Italy",
-          "code": "10595534",
+          "code": "10627738",
           "title": "Web and Software Architecture",
           "hostCredits": "6",
           "bguCredits": "4",
@@ -6681,7 +6776,10 @@ window.EXCHANGE_DATA = {
           "instead": "",
           "semester": "Fall",
           "approved": "20/01/2025",
-          "approvedBy": "מאיר גולדברג"
+          "approvedBy": "מאיר גולדברג",
+          "previousCode": "10595534",
+          "codeUrl": "https://corsidilaurea.uniroma1.it/en/course/33502/study-plan",
+          "codeProgramme": "Applied Computer Science and Artificial Intelligence (BSc)"
         }
       ],
       "listedAs": [

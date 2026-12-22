@@ -108,7 +108,7 @@ function courseMatches(course) {
   if (state.type && state.type !== "__none" && course.type !== state.type) return false;
   const query = state.query.trim().toLowerCase();
   if (!query) return true;
-  return [course.title, course.code, course.department, course.instead, course.type, course.semester, course.approvedBy, state.notes[course.id], (course.programs || []).join(" ")]
+  return [course.title, course.code, course.previousCode, course.department, course.instead, course.type, course.semester, course.approvedBy, state.notes[course.id], (course.programs || []).join(" ")]
     .join(" ")
     .toLowerCase()
     .includes(query);
@@ -222,6 +222,19 @@ function programsHtml(course) {
   return `<div class="programs"><span class="programs-label">Taught in${year}</span>${chips}${link}</div>${note}`;
 }
 
+function codeHtml(course) {
+  const code = esc(course.code || "—");
+  const shown = course.codeUrl
+    ? `<a class="code-link" href="${esc(course.codeUrl)}" target="_blank" rel="noopener noreferrer" title="Open in the university's course catalogue${course.codeProgramme ? ` (${esc(course.codeProgramme)})` : ""}">${code}</a>`
+    : code;
+  const old = course.previousCode ? `<span class="old-code" title="The code in the BGU approved list">was ${esc(course.previousCode)}</span>` : "";
+  return `${shown}${old}`;
+}
+
+function codeNoteHtml(course) {
+  return course.codeNote ? `<p class="programs-note">${esc(course.codeNote)}</p>` : "";
+}
+
 function courseHtml(course, mode) {
   const typeClass = course.type === "Mandatory Course" ? "mandatory"
     : course.type === "General Course" ? "general"
@@ -243,11 +256,12 @@ function courseHtml(course, mode) {
       </label>`;
   return `<article class="course${picked && mode !== "picked" ? " is-picked" : ""}${mode === "picked" ? " in-selection" : ""}">
     ${control}
-    <div class="course-code">${esc(course.code || "—")}</div>
+    <div class="course-code">${codeHtml(course)}</div>
     <div>
       <h3>${esc(course.title || "Untitled course")}</h3>
       <p class="course-meta">${esc(meta)}</p>
       ${course.instead ? `<p class="instead">Replaces at BGU: ${esc(course.instead)}</p>` : ""}
+      ${codeNoteHtml(course)}
       ${programsHtml(course)}
       ${noteHtml(course)}
     </div>

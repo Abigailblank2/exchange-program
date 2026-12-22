@@ -508,6 +508,23 @@ h1 {
   padding-top: 2px;
 }
 
+.code-link {
+  color: var(--teal);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.code-link:hover { text-decoration: underline; }
+
+.old-code {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.74rem;
+  color: var(--muted);
+  text-decoration: line-through;
+  text-decoration-color: rgba(0, 0, 0, 0.3);
+}
+
 .course h3 { margin: 0; font-size: 1rem; font-weight: 650; }
 
 .course-meta { margin: 4px 0 0; color: var(--muted); font-size: 0.86rem; }
